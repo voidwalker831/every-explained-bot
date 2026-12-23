@@ -91,7 +91,7 @@
       "startSec": 35.96,
       "endSec": 41.7,
       "layout": "scribe_center_punchline",
-      "mascotEmotion": "shocked",
+      "mascotEmotion": "mind_blown",
       "cameraMotion": "zoom_out"
     },
     {
@@ -109,7 +109,7 @@
       "endSec": 48.567,
       "layout": "engraving_corner_scribe",
       "imageFile": "img_02_skull_drill.png",
-      "mascotEmotion": "shocked",
+      "mascotEmotion": "mind_blown",
       "cameraMotion": "pan_left"
     },
     {
@@ -198,7 +198,7 @@
       "endSec": 91.363,
       "layout": "engraving_corner_scribe",
       "imageFile": "img_04_leeches.png",
-      "mascotEmotion": "shocked",
+      "mascotEmotion": "mind_blown",
       "cameraMotion": "zoom_in"
     },
     {
@@ -269,7 +269,7 @@
       "endSec": 127.99,
       "layout": "split_screen",
       "imageFile": "img_05_uroscopy.png",
-      "mascotEmotion": "shocked",
+      "mascotEmotion": "mind_blown",
       "cameraMotion": "pan_right"
     },
     {
@@ -286,7 +286,7 @@
       "startSec": 132.39,
       "endSec": 136.89,
       "layout": "scribe_center_punchline",
-      "mascotEmotion": "shocked",
+      "mascotEmotion": "mind_blown",
       "cameraMotion": "static"
     },
     {
@@ -349,7 +349,7 @@
       "endSec": 159.18,
       "layout": "engraving_corner_scribe",
       "imageFile": "img_06_dung_cure.png",
-      "mascotEmotion": "shocked",
+      "mascotEmotion": "mind_blown",
       "cameraMotion": "zoom_out"
     },
     {
@@ -420,7 +420,7 @@
       "endSec": 190.26,
       "layout": "split_screen",
       "imageFile": "img_07_mercury.png",
-      "mascotEmotion": "shocked",
+      "mascotEmotion": "mind_blown",
       "cameraMotion": "pan_right"
     },
     {
@@ -525,7 +525,7 @@
       "startSec": 236.86,
       "endSec": 243.19,
       "layout": "scribe_center_punchline",
-      "mascotEmotion": "shocked",
+      "mascotEmotion": "mind_blown",
       "cameraMotion": "static"
     },
     {
@@ -561,7 +561,7 @@
       "endSec": 259.087,
       "layout": "split_screen",
       "imageFile": "img_10_dead_mouse.png",
-      "mascotEmotion": "shocked",
+      "mascotEmotion": "mind_blown",
       "cameraMotion": "pan_right"
     },
     {
@@ -623,7 +623,7 @@
       "endSec": 291.19,
       "layout": "split_screen",
       "imageFile": "img_11_snail_syrup.png",
-      "mascotEmotion": "shocked",
+      "mascotEmotion": "mind_blown",
       "cameraMotion": "pan_right"
     },
     {
@@ -649,7 +649,7 @@
       "endSec": 307.685,
       "layout": "engraving_corner_scribe",
       "imageFile": "img_12_hot_iron.png",
-      "mascotEmotion": "shocked",
+      "mascotEmotion": "mind_blown",
       "cameraMotion": "zoom_in"
     },
     {
@@ -773,7 +773,7 @@
       "endSec": 364.355,
       "layout": "split_screen",
       "imageFile": "img_14_mummy_powder.png",
-      "mascotEmotion": "shocked",
+      "mascotEmotion": "mind_blown",
       "cameraMotion": "pan_right"
     },
     {
