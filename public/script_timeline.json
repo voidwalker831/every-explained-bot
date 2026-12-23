@@ -1,0 +1,450 @@
+[
+  {
+    "index": 0,
+    "tags": "BEAT: engraving_corner_scribe | sneaky | zoom_in | img_01_plague_doctor.png",
+    "text": "If you had a migraine in 1350, your doctor didn't give you Advil!",
+    "startSec": 0.0,
+    "endSec": 4.13
+  },
+  {
+    "index": 1,
+    "tags": "PAUSE: 650ms | BEAT: scribe_center_punchline | facepalm_double | static | none | MUSIC_CUT",
+    "text": "He grabbed a hand drill \u2014 just to let the demons out!",
+    "startSec": 4.78,
+    "endSec": 7.47
+  },
+  {
+    "index": 2,
+    "tags": "BEAT: split_screen | mind_blown | pan_right | img_01_plague_doctor.png",
+    "text": "Welcome to the absolute circus of medieval medicine, where the cure was almost always ten times deadlier than the disease! Today, we are speed-running every bizarre, disgusting, and downright psychotic medical treatment from the Dark Ages!",
+    "startSec": 7.47,
+    "endSec": 20.65
+  },
+  {
+    "index": 3,
+    "tags": "CHAPTER: 1. Drilling Holes In Your Skull",
+    "text": "Number one: Trepanation!",
+    "startSec": 20.65,
+    "endSec": 22.54
+  },
+  {
+    "index": 4,
+    "tags": "BEAT: engraving_corner_scribe | detective | zoom_in | img_02_skull_drill.png",
+    "text": "Imagine walking into an emergency room with a bad headache or epilepsy, and the surgeon pulls out a literal carpenter's auger! Medieval doctors firmly believed that mental illness and migraines were caused by evil spirits trapped inside your cranium.",
+    "startSec": 22.54,
+    "endSec": 35.36
+  },
+  {
+    "index": 5,
+    "tags": "PAUSE: 600ms | BEAT: scribe_center_punchline | shocked | zoom_out | none | MUSIC_CUT",
+    "text": "Their brilliant solution?! Bore a coin-sized hole straight through your skull while you were completely awake!",
+    "startSec": 35.96,
+    "endSec": 41.7
+  },
+  {
+    "index": 6,
+    "tags": "BEAT: split_screen | laughing | pan_left | img_02_skull_drill.png",
+    "text": "Surprisingly, archaeological skulls show that many patients actually survived this! Though if the infection didn't get you, the draft blowing directly onto your brain definitely ruined your week!",
+    "startSec": 41.7,
+    "endSec": 52.0
+  },
+  {
+    "index": 7,
+    "tags": "CHAPTER: 2. Bloodletting Until You Faint",
+    "text": "Number two: Bloodletting!",
+    "startSec": 52.0,
+    "endSec": 54.17
+  },
+  {
+    "index": 8,
+    "tags": "BEAT: engraving_corner_scribe | sneaky | zoom_in | img_03_bloodletting.png",
+    "text": "For nearly two thousand years, doctors thought your body ran on four magical liquids called humors: blood, phlegm, yellow bile, and black bile. Whenever you caught a fever, they assumed you simply had way too much blood sloshing around!",
+    "startSec": 54.17,
+    "endSec": 67.07
+  },
+  {
+    "index": 9,
+    "tags": "BEAT: split_screen | detective | pan_right | img_03_bloodletting.png",
+    "text": "So your local barber-surgeon \u2014 yes, the same guy who cut your hair also performed your amputations \u2014 would slice open a vein in your arm and drain you into a bowl!",
+    "startSec": 67.07,
+    "endSec": 75.88
+  },
+  {
+    "index": 10,
+    "tags": "PAUSE: 650ms | BEAT: scribe_center_punchline | facepalm_double | static | none | MUSIC_CUT",
+    "text": "And if you passed out from blood loss?! The doctor celebrated because your fever finally went down! That is like fixing a check-engine light by draining all the oil out of your car!",
+    "startSec": 76.53,
+    "endSec": 85.48
+  },
+  {
+    "index": 11,
+    "tags": "CHAPTER: 3. Weaponized Swamp Leeches",
+    "text": "Number three: Medical Leeches!",
+    "startSec": 85.48,
+    "endSec": 87.69
+  },
+  {
+    "index": 12,
+    "tags": "BEAT: engraving_corner_scribe | shocked | zoom_in | img_04_leeches.png",
+    "text": "When knives felt a bit too aggressive, physicians turned to slimy, blood-sucking swamp worms! They slapped leeches onto your forehead, your gums, and even places the sun never shines to suck out bad humors!",
+    "startSec": 87.69,
+    "endSec": 98.71
+  },
+  {
+    "index": 13,
+    "tags": "BEAT: split_screen | laughing | pan_left | img_04_leeches.png",
+    "text": "Leeches became so wildly popular in medieval Europe that they nearly went extinct! People even kept jars of hungry leeches on their kitchen counters like spicy pickles!",
+    "startSec": 98.71,
+    "endSec": 107.57
+  },
+  {
+    "index": 14,
+    "tags": "PAUSE: 550ms | BEAT: scribe_center_punchline | mind_blown | static | none | MUSIC_CUT",
+    "text": "The funniest part?! Modern hospitals actually still use leeches today for microsurgery \u2014 meaning medieval doctors accidentally got one thing right by pure, blind luck!",
+    "startSec": 108.12,
+    "endSec": 118.34
+  },
+  {
+    "index": 15,
+    "tags": "CHAPTER: 4. Uroscopy (And Tasting Pee)",
+    "text": "Number four: Uroscopy!",
+    "startSec": 118.34,
+    "endSec": 120.59
+  },
+  {
+    "index": 16,
+    "tags": "BEAT: engraving_corner_scribe | detective | zoom_in | img_05_uroscopy.png",
+    "text": "Before blood tests existed, a doctor's number one diagnostic tool was a glass flask of your morning pee! They held it up to the sunlight, checking the color, the smell, and the sediment floating at the bottom!",
+    "startSec": 120.59,
+    "endSec": 131.69
+  },
+  {
+    "index": 17,
+    "tags": "PAUSE: 700ms | BEAT: scribe_center_punchline | shocked | static | none | MUSIC_CUT",
+    "text": "And when looking wasn't enough... the doctor dipped a finger in and tasted it!",
+    "startSec": 132.39,
+    "endSec": 136.89
+  },
+  {
+    "index": 18,
+    "tags": "BEAT: split_screen | facepalm_double | pan_right | img_05_uroscopy.png",
+    "text": "If it tasted sweet like honey, congratulations \u2014 you had diabetes! Honestly, at that point, I think the doctor needed a raise way more than the patient needed a prescription!",
+    "startSec": 136.89,
+    "endSec": 146.27
+  },
+  {
+    "index": 19,
+    "tags": "CHAPTER: 5. Poop Paste For Wounds",
+    "text": "Number five: Animal Dung Ointments!",
+    "startSec": 146.27,
+    "endSec": 148.76
+  },
+  {
+    "index": 20,
+    "tags": "BEAT: engraving_corner_scribe | sneaky | zoom_in | img_06_dung_cure.png",
+    "text": "Got a nasty cut from a rusty sword or a raging skin rash?! Don't worry, the village apothecary has a fresh batch of warm pigeon, dog, or cow manure mixed with wine and honey!",
+    "startSec": 148.76,
+    "endSec": 158.58
+  },
+  {
+    "index": 21,
+    "tags": "PAUSE: 600ms | BEAT: scribe_center_punchline | facepalm_double | static | none | MUSIC_CUT",
+    "text": "They literally packed literal feces straight into open bleeding wounds to keep them moist!",
+    "startSec": 159.18,
+    "endSec": 163.83
+  },
+  {
+    "index": 22,
+    "tags": "BEAT: split_screen | laughing | pan_left | img_06_dung_cure.png",
+    "text": "Spoiler alert: packing bacteria-ridden poop into a cut is a fantastic speed-run strategy for gangrene and tetanus! Who could have possibly seen that coming?!",
+    "startSec": 163.83,
+    "endSec": 172.65
+  },
+  {
+    "index": 23,
+    "tags": "CHAPTER: 6. Drinking Liquid Mercury",
+    "text": "Number six: Liquid Mercury!",
+    "startSec": 172.65,
+    "endSec": 175.1
+  },
+  {
+    "index": 24,
+    "tags": "BEAT: engraving_corner_scribe | mind_blown | zoom_in | img_07_mercury.png",
+    "text": "Alchemy was huge in the Middle Ages, and nothing looked more magical than shiny, liquid quicksilver! Doctors prescribed mercury pills, mercury ointments, and steaming mercury baths for syphilis and skin infections!",
+    "startSec": 175.1,
+    "endSec": 186.56
+  },
+  {
+    "index": 25,
+    "tags": "BEAT: split_screen | shocked | pan_right | img_07_mercury.png",
+    "text": "Patients didn't just rub it on their skin \u2014 they swallowed it!",
+    "startSec": 186.56,
+    "endSec": 189.61
+  },
+  {
+    "index": 26,
+    "tags": "PAUSE: 650ms | BEAT: scribe_center_punchline | laughing | static | none | MUSIC_CUT",
+    "text": "Your teeth fell out, your kidneys shut down, and your brain turned into Swiss cheese \u2014 but hey, at least your rash stopped itching because you were dead!",
+    "startSec": 190.26,
+    "endSec": 197.67
+  },
+  {
+    "index": 27,
+    "tags": "CHAPTER: 7. Roasted Viper Meat",
+    "text": "Number seven: Theriac and Viper Flesh!",
+    "startSec": 197.67,
+    "endSec": 200.88
+  },
+  {
+    "index": 28,
+    "tags": "BEAT: engraving_corner_scribe | detective | zoom_in | img_08_viper_potion.png",
+    "text": "If you were rich enough to afford luxury medicine, you bought Theriac \u2014 a sixty-ingredient sludge made from opium, cinnamon, honey, and chopped-up venomous vipers!",
+    "startSec": 200.88,
+    "endSec": 210.13
+  },
+  {
+    "index": 29,
+    "tags": "BEAT: split_screen | sneaky | pan_left | img_08_viper_potion.png",
+    "text": "The logic was pure medieval poetry: since a snake's venom can kill you, eating the snake must obviously make you invincible against poison!",
+    "startSec": 210.13,
+    "endSec": 217.98
+  },
+  {
+    "index": 30,
+    "tags": "PAUSE: 600ms | BEAT: scribe_center_punchline | facepalm_double | static | none | MUSIC_CUT",
+    "text": "It took up to twelve years to ferment in jars \u2014 which meant by the time your medicine was ready, you had already died of old age!",
+    "startSec": 218.58,
+    "endSec": 225.27
+  },
+  {
+    "index": 31,
+    "tags": "CHAPTER: 8. Eating Crushed Diamonds",
+    "text": "Number eight: Crushed Gemstones!",
+    "startSec": 225.27,
+    "endSec": 227.8
+  },
+  {
+    "index": 32,
+    "tags": "BEAT: engraving_corner_scribe | laughing | zoom_in | img_09_gemstones.png",
+    "text": "When Pope Clement the Seventh fell gravely ill in 1534, his doctors fed him fourteen spoonfuls of ground-up diamonds, emeralds, and sapphires!",
+    "startSec": 227.8,
+    "endSec": 236.21
+  },
+  {
+    "index": 33,
+    "tags": "PAUSE: 650ms | BEAT: scribe_center_punchline | shocked | static | none | MUSIC_CUT",
+    "text": "Instead of curing his stomachache, the microscopic diamond dust shredded his digestive tract like tiny razor blades!",
+    "startSec": 236.86,
+    "endSec": 243.19
+  },
+  {
+    "index": 34,
+    "tags": "BEAT: split_screen | mind_blown | pan_right | img_09_gemstones.png",
+    "text": "The treatment cost the equivalent of a small kingdom and killed him faster than the illness ever could! Truly a royal scam!",
+    "startSec": 243.19,
+    "endSec": 250.05
+  },
+  {
+    "index": 35,
+    "tags": "CHAPTER: 9. Dead Mouse Mouthwash",
+    "text": "Number nine: Dead Mouse Toothpaste!",
+    "startSec": 250.05,
+    "endSec": 252.54
+  },
+  {
+    "index": 36,
+    "tags": "BEAT: engraving_corner_scribe | sneaky | zoom_in | img_10_dead_mouse.png",
+    "text": "Having a toothache in medieval England was pure nightmare fuel because there was no anesthesia. So folk healers recommended cutting a dead mouse in half and pressing it directly onto your aching gum!",
+    "startSec": 252.54,
+    "endSec": 262.36
+  },
+  {
+    "index": 37,
+    "tags": "PAUSE: 650ms | BEAT: scribe_center_punchline | facepalm_double | static | none | MUSIC_CUT",
+    "text": "And if you wanted to prevent cavities altogether?! You had to rinse your mouth with goat urine once a month!",
+    "startSec": 263.01,
+    "endSec": 268.31
+  },
+  {
+    "index": 38,
+    "tags": "BEAT: split_screen | laughing | pan_left | img_10_dead_mouse.png",
+    "text": "Honestly, if those were my dental hygiene options, I would just let all my teeth fall out and live on soup!",
+    "startSec": 268.31,
+    "endSec": 273.4
+  },
+  {
+    "index": 39,
+    "tags": "CHAPTER: 10. Boiled Snail Slime",
+    "text": "Number ten: Snail Slime Syrup!",
+    "startSec": 273.4,
+    "endSec": 276.49
+  },
+  {
+    "index": 40,
+    "tags": "BEAT: engraving_corner_scribe | detective | zoom_in | img_11_snail_syrup.png",
+    "text": "Got a nasty winter cough or tuberculosis?! Medieval monks boiled live garden snails in milk and sugar until they dissolved into a thick, foamy goo!",
+    "startSec": 276.49,
+    "endSec": 285.03
+  },
+  {
+    "index": 41,
+    "tags": "BEAT: split_screen | shocked | pan_right | img_11_snail_syrup.png",
+    "text": "They believed the slimy trail of a snail would coat your irritated throat just like it coats a wet cabbage leaf!",
+    "startSec": 285.03,
+    "endSec": 290.64
+  },
+  {
+    "index": 42,
+    "tags": "PAUSE: 550ms | BEAT: scribe_center_punchline | mind_blown | static | none | MUSIC_CUT",
+    "text": "And plot twist: snail mucin is now a multi-billion dollar ingredient in luxury skincare! Medieval peasants were basically drinking high-end face serum!",
+    "startSec": 291.19,
+    "endSec": 300.81
+  },
+  {
+    "index": 43,
+    "tags": "CHAPTER: 11. Red-Hot Iron Pokers",
+    "text": "Number eleven: Cauterization With Fire!",
+    "startSec": 300.81,
+    "endSec": 303.58
+  },
+  {
+    "index": 44,
+    "tags": "BEAT: engraving_corner_scribe | shocked | zoom_in | img_12_hot_iron.png",
+    "text": "Before stitches and antibiotics were standard, stopping massive bleeding on a battlefield meant heating a flat iron poker in a campfire until it glowed bright orange!",
+    "startSec": 303.58,
+    "endSec": 311.79
+  },
+  {
+    "index": 45,
+    "tags": "PAUSE: 650ms | BEAT: scribe_center_punchline | mind_blown | static | none | MUSIC_CUT",
+    "text": "Then the surgeon jammed it straight onto your open wound \u2014 searing your flesh shut like a ribeye steak!",
+    "startSec": 312.44,
+    "endSec": 318.33
+  },
+  {
+    "index": 46,
+    "tags": "BEAT: split_screen | facepalm_double | pan_left | img_12_hot_iron.png",
+    "text": "If you didn't die from the sheer shock of the pain, the third-degree burn usually got infected three days later anyway!",
+    "startSec": 318.33,
+    "endSec": 324.34
+  },
+  {
+    "index": 47,
+    "tags": "CHAPTER: 12. Strapping Live Chickens To Buboes",
+    "text": "Number twelve: The Vicary Method!",
+    "startSec": 324.34,
+    "endSec": 326.87
+  },
+  {
+    "index": 48,
+    "tags": "BEAT: engraving_corner_scribe | sneaky | zoom_in | img_13_plague_chicken.png",
+    "text": "During the Black Death, doctors were desperate for anything that could pull the poison out of swollen plague buboes. Enter Thomas Vicary, who invented a truly clucking masterpiece!",
+    "startSec": 326.87,
+    "endSec": 336.17
+  },
+  {
+    "index": 49,
+    "tags": "PAUSE: 700ms | BEAT: scribe_center_punchline | laughing | static | none | MUSIC_CUT",
+    "text": "You had to pluck all the feathers off a live chicken's butt and strap it tightly onto your swollen lymph nodes!",
+    "startSec": 336.87,
+    "endSec": 341.88
+  },
+  {
+    "index": 50,
+    "tags": "BEAT: split_screen | facepalm_double | pan_right | img_13_plague_chicken.png",
+    "text": "When the poor chicken gasped and died from the fever, you simply untied it and strapped on a fresh chicken until either you or the local poultry population went extinct!",
+    "startSec": 341.88,
+    "endSec": 350.25
+  },
+  {
+    "index": 51,
+    "tags": "CHAPTER: 13. Eating Egyptian Mummies",
+    "text": "Number thirteen: Cannibal Mummy Powder!",
+    "startSec": 350.25,
+    "endSec": 352.74
+  },
+  {
+    "index": 52,
+    "tags": "BEAT: engraving_corner_scribe | mind_blown | zoom_in | img_14_mummy_powder.png",
+    "text": "By the late Middle Ages, European apothecaries were grinding up stolen ancient Egyptian mummies into fine brown dust called Mumia!",
+    "startSec": 352.74,
+    "endSec": 360.51
+  },
+  {
+    "index": 53,
+    "tags": "BEAT: split_screen | shocked | pan_left | img_14_mummy_powder.png",
+    "text": "Kings, nobles, and everyday citizens stirred corpse powder into their wine to cure bruises, stomach ulcers, and internal bleeding!",
+    "startSec": 360.51,
+    "endSec": 368.2
+  },
+  {
+    "index": 54,
+    "tags": "PAUSE: 650ms | BEAT: scribe_center_punchline | detective | static | none | MUSIC_CUT",
+    "text": "That's right \u2014 Europeans spent centuries calling other cultures savages while casually snacking on three-thousand-year-old pharaohs!",
+    "startSec": 368.85,
+    "endSec": 376.22
+  },
+  {
+    "index": 55,
+    "tags": "CHAPTER: 14. Horoscope Surgery",
+    "text": "Number fourteen: Medical Astrology!",
+    "startSec": 376.22,
+    "endSec": 379.31
+  },
+  {
+    "index": 56,
+    "tags": "BEAT: engraving_corner_scribe | detective | zoom_in | img_15_astrology.png",
+    "text": "Imagine bleeding out from a broken leg, and your doctor refuses to touch you because Mars is currently in retrograde!",
+    "startSec": 379.31,
+    "endSec": 385.04
+  },
+  {
+    "index": 57,
+    "tags": "BEAT: split_screen | laughing | pan_right | img_15_astrology.png",
+    "text": "Every single medieval physician was required by law to cast your astrological birth chart before prescribing a laxative or pulling a tooth!",
+    "startSec": 385.04,
+    "endSec": 392.17
+  },
+  {
+    "index": 58,
+    "tags": "PAUSE: 600ms | BEAT: scribe_center_punchline | facepalm_double | static | none | MUSIC_CUT",
+    "text": "If the moon was in the wrong zodiac sign, operating on your stomach was literally illegal \u2014 so you just had to lie there and hope the stars hurried up!",
+    "startSec": 392.77,
+    "endSec": 400.02
+  },
+  {
+    "index": 59,
+    "tags": "CHAPTER: 15. Sniffing Fart Jars",
+    "text": "Number fifteen: Plague Mask Aromatherapy!",
+    "startSec": 400.02,
+    "endSec": 403.35
+  },
+  {
+    "index": 60,
+    "tags": "BEAT: engraving_corner_scribe | sneaky | zoom_in | img_16_fart_jars.png",
+    "text": "Everyone knows the iconic beak mask stuffed with dried flowers and spices to block miasma \u2014 the toxic bad air doctors thought caused the plague!",
+    "startSec": 403.35,
+    "endSec": 411.4
+  },
+  {
+    "index": 61,
+    "tags": "PAUSE: 650ms | BEAT: scribe_center_punchline | laughing | static | none | MUSIC_CUT",
+    "text": "What history books leave out is that some doctors fought bad air with even worse air \u2014 by keeping jars of their own farts on the windowsill and sniffing them during plague outbreaks!",
+    "startSec": 412.05,
+    "endSec": 421.26
+  },
+  {
+    "index": 62,
+    "tags": "BEAT: split_screen | mind_blown | pan_left | img_16_fart_jars.png",
+    "text": "Honestly, if that didn't cure the plague, it at least guaranteed nobody ever came within six feet of you \u2014 making it the world's first successful social distancing!",
+    "startSec": 421.26,
+    "endSec": 429.59
+  },
+  {
+    "index": 63,
+    "tags": "BEAT: scribe_center_punchline | laughing | zoom_in | none",
+    "text": "So the next time you complain about a long wait at the pharmacy, just be grateful your doctor isn't coming at you with a hand drill and a shaved chicken! Hit subscribe if you survived this checkup, and tell me in the comments which medieval cure you would actually try!",
+    "startSec": 429.59,
+    "endSec": 441.81
+  }
+]

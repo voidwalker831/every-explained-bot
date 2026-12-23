@@ -1,0 +1,6557 @@
+[
+  {
+    "word": "If",
+    "start": 0.0,
+    "end": 0.3
+  },
+  {
+    "word": "you",
+    "start": 0.3,
+    "end": 0.42
+  },
+  {
+    "word": "had",
+    "start": 0.42,
+    "end": 0.56
+  },
+  {
+    "word": "a",
+    "start": 0.56,
+    "end": 0.64
+  },
+  {
+    "word": "migraine",
+    "start": 0.64,
+    "end": 1.0
+  },
+  {
+    "word": "in",
+    "start": 1.0,
+    "end": 1.22
+  },
+  {
+    "word": "1350,",
+    "start": 1.22,
+    "end": 1.92
+  },
+  {
+    "word": "your",
+    "start": 2.28,
+    "end": 2.32
+  },
+  {
+    "word": "doctor",
+    "start": 2.32,
+    "end": 2.7
+  },
+  {
+    "word": "didn't",
+    "start": 2.7,
+    "end": 3.02
+  },
+  {
+    "word": "give",
+    "start": 3.02,
+    "end": 3.14
+  },
+  {
+    "word": "you",
+    "start": 3.14,
+    "end": 3.3
+  },
+  {
+    "word": "Advil.",
+    "start": 3.3,
+    "end": 3.66
+  },
+  {
+    "word": "He",
+    "start": 4.74,
+    "end": 4.92
+  },
+  {
+    "word": "grabbed",
+    "start": 4.92,
+    "end": 5.14
+  },
+  {
+    "word": "a",
+    "start": 5.14,
+    "end": 5.32
+  },
+  {
+    "word": "hand",
+    "start": 5.32,
+    "end": 5.5
+  },
+  {
+    "word": "drill",
+    "start": 5.5,
+    "end": 5.72
+  },
+  {
+    "word": "just",
+    "start": 5.72,
+    "end": 6.12
+  },
+  {
+    "word": "to",
+    "start": 6.12,
+    "end": 6.28
+  },
+  {
+    "word": "let",
+    "start": 6.28,
+    "end": 6.38
+  },
+  {
+    "word": "the",
+    "start": 6.38,
+    "end": 6.52
+  },
+  {
+    "word": "demons",
+    "start": 6.52,
+    "end": 6.78
+  },
+  {
+    "word": "out.",
+    "start": 6.78,
+    "end": 7.1
+  },
+  {
+    "word": "Welcome",
+    "start": 7.62,
+    "end": 7.76
+  },
+  {
+    "word": "to",
+    "start": 7.76,
+    "end": 8.04
+  },
+  {
+    "word": "the",
+    "start": 8.04,
+    "end": 8.12
+  },
+  {
+    "word": "absolute",
+    "start": 8.12,
+    "end": 8.32
+  },
+  {
+    "word": "circus",
+    "start": 8.32,
+    "end": 8.84
+  },
+  {
+    "word": "of",
+    "start": 8.84,
+    "end": 9.16
+  },
+  {
+    "word": "medieval",
+    "start": 9.16,
+    "end": 9.38
+  },
+  {
+    "word": "medicine,",
+    "start": 9.38,
+    "end": 9.84
+  },
+  {
+    "word": "where",
+    "start": 10.16,
+    "end": 10.44
+  },
+  {
+    "word": "the",
+    "start": 10.44,
+    "end": 10.56
+  },
+  {
+    "word": "cure",
+    "start": 10.56,
+    "end": 10.8
+  },
+  {
+    "word": "was",
+    "start": 10.8,
+    "end": 11.04
+  },
+  {
+    "word": "almost",
+    "start": 11.04,
+    "end": 11.32
+  },
+  {
+    "word": "always",
+    "start": 11.32,
+    "end": 11.7
+  },
+  {
+    "word": "ten",
+    "start": 11.7,
+    "end": 11.98
+  },
+  {
+    "word": "times",
+    "start": 11.98,
+    "end": 12.32
+  },
+  {
+    "word": "deadlier",
+    "start": 12.32,
+    "end": 12.86
+  },
+  {
+    "word": "than",
+    "start": 12.86,
+    "end": 13.12
+  },
+  {
+    "word": "the",
+    "start": 13.12,
+    "end": 13.22
+  },
+  {
+    "word": "disease.",
+    "start": 13.22,
+    "end": 13.46
+  },
+  {
+    "word": "Today,",
+    "start": 14.36,
+    "end": 14.62
+  },
+  {
+    "word": "we",
+    "start": 14.98,
+    "end": 15.14
+  },
+  {
+    "word": "are",
+    "start": 15.14,
+    "end": 15.24
+  },
+  {
+    "word": "speedrunning",
+    "start": 15.24,
+    "end": 15.7
+  },
+  {
+    "word": "every",
+    "start": 15.7,
+    "end": 16.0
+  },
+  {
+    "word": "bizarre,",
+    "start": 16.0,
+    "end": 16.38
+  },
+  {
+    "word": "disgusting,",
+    "start": 16.56,
+    "end": 16.96
+  },
+  {
+    "word": "and",
+    "start": 17.26,
+    "end": 17.32
+  },
+  {
+    "word": "downright",
+    "start": 17.32,
+    "end": 17.7
+  },
+  {
+    "word": "psychotic",
+    "start": 17.7,
+    "end": 18.12
+  },
+  {
+    "word": "medical",
+    "start": 18.12,
+    "end": 18.62
+  },
+  {
+    "word": "treatment",
+    "start": 18.62,
+    "end": 18.98
+  },
+  {
+    "word": "from",
+    "start": 18.98,
+    "end": 19.26
+  },
+  {
+    "word": "the",
+    "start": 19.26,
+    "end": 19.36
+  },
+  {
+    "word": "Dark",
+    "start": 19.36,
+    "end": 19.6
+  },
+  {
+    "word": "Ages.",
+    "start": 19.6,
+    "end": 19.86
+  },
+  {
+    "word": "Number",
+    "start": 20.74,
+    "end": 20.92
+  },
+  {
+    "word": "1.",
+    "start": 20.92,
+    "end": 21.24
+  },
+  {
+    "word": "Trepanation.",
+    "start": 21.6,
+    "end": 22.0
+  },
+  {
+    "word": "Imagine",
+    "start": 23.12,
+    "end": 23.12
+  },
+  {
+    "word": "walking",
+    "start": 23.12,
+    "end": 23.48
+  },
+  {
+    "word": "into",
+    "start": 23.48,
+    "end": 23.8
+  },
+  {
+    "word": "an",
+    "start": 23.8,
+    "end": 23.98
+  },
+  {
+    "word": "emergency",
+    "start": 23.98,
+    "end": 24.24
+  },
+  {
+    "word": "room",
+    "start": 24.24,
+    "end": 24.64
+  },
+  {
+    "word": "with",
+    "start": 24.64,
+    "end": 24.78
+  },
+  {
+    "word": "a",
+    "start": 24.78,
+    "end": 24.86
+  },
+  {
+    "word": "bad",
+    "start": 24.86,
+    "end": 25.1
+  },
+  {
+    "word": "headache",
+    "start": 25.1,
+    "end": 25.42
+  },
+  {
+    "word": "or",
+    "start": 25.42,
+    "end": 25.68
+  },
+  {
+    "word": "epilepsy,",
+    "start": 25.68,
+    "end": 26.08
+  },
+  {
+    "word": "and",
+    "start": 26.16,
+    "end": 26.66
+  },
+  {
+    "word": "the",
+    "start": 26.66,
+    "end": 26.76
+  },
+  {
+    "word": "surgeon",
+    "start": 26.76,
+    "end": 26.98
+  },
+  {
+    "word": "pulls",
+    "start": 26.98,
+    "end": 27.3
+  },
+  {
+    "word": "out",
+    "start": 27.3,
+    "end": 27.52
+  },
+  {
+    "word": "a",
+    "start": 27.52,
+    "end": 27.6
+  },
+  {
+    "word": "literal",
+    "start": 27.6,
+    "end": 27.86
+  },
+  {
+    "word": "carpenter's",
+    "start": 27.86,
+    "end": 28.64
+  },
+  {
+    "word": "auger.",
+    "start": 28.64,
+    "end": 29.1
+  },
+  {
+    "word": "Medieval",
+    "start": 29.1,
+    "end": 29.88
+  },
+  {
+    "word": "doctors",
+    "start": 29.88,
+    "end": 30.34
+  },
+  {
+    "word": "firmly",
+    "start": 30.34,
+    "end": 30.64
+  },
+  {
+    "word": "believe",
+    "start": 30.64,
+    "end": 31.06
+  },
+  {
+    "word": "that",
+    "start": 31.06,
+    "end": 31.26
+  },
+  {
+    "word": "mental",
+    "start": 31.26,
+    "end": 31.52
+  },
+  {
+    "word": "illness",
+    "start": 31.52,
+    "end": 31.82
+  },
+  {
+    "word": "and",
+    "start": 31.82,
+    "end": 32.0
+  },
+  {
+    "word": "migraines",
+    "start": 32.0,
+    "end": 32.5
+  },
+  {
+    "word": "were",
+    "start": 32.5,
+    "end": 32.56
+  },
+  {
+    "word": "caused",
+    "start": 32.56,
+    "end": 32.74
+  },
+  {
+    "word": "by",
+    "start": 32.74,
+    "end": 32.94
+  },
+  {
+    "word": "evil",
+    "start": 32.94,
+    "end": 33.2
+  },
+  {
+    "word": "spirits",
+    "start": 33.2,
+    "end": 33.64
+  },
+  {
+    "word": "trapped",
+    "start": 33.64,
+    "end": 33.9
+  },
+  {
+    "word": "inside",
+    "start": 33.9,
+    "end": 34.34
+  },
+  {
+    "word": "your",
+    "start": 34.34,
+    "end": 34.48
+  },
+  {
+    "word": "cranium.",
+    "start": 34.48,
+    "end": 34.88
+  },
+  {
+    "word": "Their",
+    "start": 35.96,
+    "end": 36.24
+  },
+  {
+    "word": "brilliant",
+    "start": 36.24,
+    "end": 36.58
+  },
+  {
+    "word": "solution?",
+    "start": 36.58,
+    "end": 36.96
+  },
+  {
+    "word": "Or",
+    "start": 37.74,
+    "end": 37.88
+  },
+  {
+    "word": "a",
+    "start": 37.88,
+    "end": 38.04
+  },
+  {
+    "word": "coin",
+    "start": 38.04,
+    "end": 38.22
+  },
+  {
+    "word": "-sized",
+    "start": 38.22,
+    "end": 38.48
+  },
+  {
+    "word": "hole",
+    "start": 38.48,
+    "end": 38.76
+  },
+  {
+    "word": "straight",
+    "start": 38.76,
+    "end": 39.08
+  },
+  {
+    "word": "through",
+    "start": 39.08,
+    "end": 39.28
+  },
+  {
+    "word": "your",
+    "start": 39.28,
+    "end": 39.4
+  },
+  {
+    "word": "skull",
+    "start": 39.4,
+    "end": 39.64
+  },
+  {
+    "word": "while",
+    "start": 39.64,
+    "end": 39.92
+  },
+  {
+    "word": "you",
+    "start": 39.92,
+    "end": 40.04
+  },
+  {
+    "word": "were",
+    "start": 40.04,
+    "end": 40.14
+  },
+  {
+    "word": "completely",
+    "start": 40.14,
+    "end": 40.5
+  },
+  {
+    "word": "awake?",
+    "start": 40.5,
+    "end": 41.02
+  },
+  {
+    "word": "Surprisingly,",
+    "start": 41.82,
+    "end": 42.14
+  },
+  {
+    "word": "archaeological",
+    "start": 42.76,
+    "end": 43.08
+  },
+  {
+    "word": "skulls",
+    "start": 43.08,
+    "end": 43.62
+  },
+  {
+    "word": "show",
+    "start": 43.62,
+    "end": 44.1
+  },
+  {
+    "word": "that",
+    "start": 44.1,
+    "end": 44.22
+  },
+  {
+    "word": "many",
+    "start": 44.22,
+    "end": 44.36
+  },
+  {
+    "word": "patients",
+    "start": 44.36,
+    "end": 44.72
+  },
+  {
+    "word": "actually",
+    "start": 44.72,
+    "end": 44.98
+  },
+  {
+    "word": "survived",
+    "start": 44.98,
+    "end": 45.28
+  },
+  {
+    "word": "this.",
+    "start": 45.28,
+    "end": 45.64
+  },
+  {
+    "word": "Though",
+    "start": 46.28,
+    "end": 46.4
+  },
+  {
+    "word": "if",
+    "start": 46.4,
+    "end": 46.52
+  },
+  {
+    "word": "the",
+    "start": 46.52,
+    "end": 46.62
+  },
+  {
+    "word": "infection",
+    "start": 46.62,
+    "end": 46.9
+  },
+  {
+    "word": "didn't",
+    "start": 46.9,
+    "end": 47.34
+  },
+  {
+    "word": "get",
+    "start": 47.34,
+    "end": 47.52
+  },
+  {
+    "word": "you,",
+    "start": 47.52,
+    "end": 47.76
+  },
+  {
+    "word": "the",
+    "start": 48.22,
+    "end": 48.3
+  },
+  {
+    "word": "draft",
+    "start": 48.3,
+    "end": 48.54
+  },
+  {
+    "word": "blowing",
+    "start": 48.54,
+    "end": 48.8
+  },
+  {
+    "word": "directly",
+    "start": 48.8,
+    "end": 49.32
+  },
+  {
+    "word": "onto",
+    "start": 49.32,
+    "end": 49.66
+  },
+  {
+    "word": "your",
+    "start": 49.66,
+    "end": 49.84
+  },
+  {
+    "word": "brain",
+    "start": 49.84,
+    "end": 50.1
+  },
+  {
+    "word": "definitely",
+    "start": 50.1,
+    "end": 50.52
+  },
+  {
+    "word": "ruined",
+    "start": 50.52,
+    "end": 50.96
+  },
+  {
+    "word": "your",
+    "start": 50.96,
+    "end": 51.16
+  },
+  {
+    "word": "week.",
+    "start": 51.16,
+    "end": 51.38
+  },
+  {
+    "word": "Number",
+    "start": 52.12,
+    "end": 52.26
+  },
+  {
+    "word": "2.",
+    "start": 52.26,
+    "end": 52.52
+  },
+  {
+    "word": "Bloodletting.",
+    "start": 53.22,
+    "end": 53.64
+  },
+  {
+    "word": "For",
+    "start": 54.17,
+    "end": 54.4
+  },
+  {
+    "word": "nearly",
+    "start": 54.4,
+    "end": 54.56
+  },
+  {
+    "word": "2",
+    "start": 54.56,
+    "end": 54.9
+  },
+  {
+    "word": ",000",
+    "start": 54.9,
+    "end": 55.32
+  },
+  {
+    "word": "years,",
+    "start": 55.32,
+    "end": 55.58
+  },
+  {
+    "word": "doctors",
+    "start": 55.78,
+    "end": 56.1
+  },
+  {
+    "word": "thought",
+    "start": 56.1,
+    "end": 56.34
+  },
+  {
+    "word": "your",
+    "start": 56.34,
+    "end": 56.48
+  },
+  {
+    "word": "body",
+    "start": 56.48,
+    "end": 56.76
+  },
+  {
+    "word": "ran",
+    "start": 56.76,
+    "end": 56.98
+  },
+  {
+    "word": "on",
+    "start": 56.98,
+    "end": 57.12
+  },
+  {
+    "word": "four",
+    "start": 57.12,
+    "end": 57.34
+  },
+  {
+    "word": "magical",
+    "start": 57.34,
+    "end": 57.8
+  },
+  {
+    "word": "liquids",
+    "start": 57.8,
+    "end": 58.18
+  },
+  {
+    "word": "called",
+    "start": 58.18,
+    "end": 58.78
+  },
+  {
+    "word": "humors,",
+    "start": 58.78,
+    "end": 59.28
+  },
+  {
+    "word": "blood,",
+    "start": 59.48,
+    "end": 59.64
+  },
+  {
+    "word": "phlegm,",
+    "start": 60.08,
+    "end": 60.42
+  },
+  {
+    "word": "yellow",
+    "start": 60.62,
+    "end": 60.86
+  },
+  {
+    "word": "bile,",
+    "start": 60.86,
+    "end": 61.26
+  },
+  {
+    "word": "and",
+    "start": 61.6,
+    "end": 61.64
+  },
+  {
+    "word": "black",
+    "start": 61.64,
+    "end": 61.84
+  },
+  {
+    "word": "bile.",
+    "start": 61.84,
+    "end": 62.22
+  },
+  {
+    "word": "Whenever",
+    "start": 62.7,
+    "end": 62.82
+  },
+  {
+    "word": "you",
+    "start": 62.82,
+    "end": 63.06
+  },
+  {
+    "word": "caught",
+    "start": 63.06,
+    "end": 63.24
+  },
+  {
+    "word": "a",
+    "start": 63.24,
+    "end": 63.34
+  },
+  {
+    "word": "fever,",
+    "start": 63.34,
+    "end": 63.58
+  },
+  {
+    "word": "they",
+    "start": 63.9,
+    "end": 64.02
+  },
+  {
+    "word": "assumed",
+    "start": 64.02,
+    "end": 64.26
+  },
+  {
+    "word": "you",
+    "start": 64.26,
+    "end": 64.42
+  },
+  {
+    "word": "simply",
+    "start": 64.42,
+    "end": 64.72
+  },
+  {
+    "word": "had",
+    "start": 64.72,
+    "end": 64.9
+  },
+  {
+    "word": "way",
+    "start": 64.9,
+    "end": 65.18
+  },
+  {
+    "word": "too",
+    "start": 65.18,
+    "end": 65.44
+  },
+  {
+    "word": "much",
+    "start": 65.44,
+    "end": 65.6
+  },
+  {
+    "word": "blood",
+    "start": 65.6,
+    "end": 65.88
+  },
+  {
+    "word": "sloshing",
+    "start": 65.88,
+    "end": 66.32
+  },
+  {
+    "word": "around.",
+    "start": 66.32,
+    "end": 66.5
+  },
+  {
+    "word": "So",
+    "start": 67.18,
+    "end": 67.36
+  },
+  {
+    "word": "your",
+    "start": 67.36,
+    "end": 67.5
+  },
+  {
+    "word": "local",
+    "start": 67.5,
+    "end": 67.74
+  },
+  {
+    "word": "barber",
+    "start": 67.74,
+    "end": 68.12
+  },
+  {
+    "word": "surgeon?",
+    "start": 68.12,
+    "end": 68.3
+  },
+  {
+    "word": "Yes,",
+    "start": 68.88,
+    "end": 69.26
+  },
+  {
+    "word": "the",
+    "start": 69.6,
+    "end": 69.76
+  },
+  {
+    "word": "same",
+    "start": 69.76,
+    "end": 69.94
+  },
+  {
+    "word": "guy",
+    "start": 69.94,
+    "end": 70.18
+  },
+  {
+    "word": "who",
+    "start": 70.18,
+    "end": 70.3
+  },
+  {
+    "word": "cut",
+    "start": 70.3,
+    "end": 70.44
+  },
+  {
+    "word": "your",
+    "start": 70.44,
+    "end": 70.6
+  },
+  {
+    "word": "hair",
+    "start": 70.6,
+    "end": 70.76
+  },
+  {
+    "word": "also",
+    "start": 70.76,
+    "end": 70.98
+  },
+  {
+    "word": "performed",
+    "start": 70.98,
+    "end": 71.26
+  },
+  {
+    "word": "your",
+    "start": 71.26,
+    "end": 71.52
+  },
+  {
+    "word": "amputations",
+    "start": 71.52,
+    "end": 72.22
+  },
+  {
+    "word": "would",
+    "start": 72.22,
+    "end": 72.54
+  },
+  {
+    "word": "slice",
+    "start": 72.54,
+    "end": 72.74
+  },
+  {
+    "word": "open",
+    "start": 72.74,
+    "end": 73.08
+  },
+  {
+    "word": "a",
+    "start": 73.08,
+    "end": 73.2
+  },
+  {
+    "word": "vein",
+    "start": 73.2,
+    "end": 73.4
+  },
+  {
+    "word": "in",
+    "start": 73.4,
+    "end": 73.56
+  },
+  {
+    "word": "your",
+    "start": 73.56,
+    "end": 73.66
+  },
+  {
+    "word": "arm",
+    "start": 73.66,
+    "end": 73.94
+  },
+  {
+    "word": "and",
+    "start": 73.94,
+    "end": 74.1
+  },
+  {
+    "word": "drain",
+    "start": 74.1,
+    "end": 74.28
+  },
+  {
+    "word": "you",
+    "start": 74.28,
+    "end": 74.48
+  },
+  {
+    "word": "into",
+    "start": 74.48,
+    "end": 74.64
+  },
+  {
+    "word": "a",
+    "start": 74.64,
+    "end": 74.76
+  },
+  {
+    "word": "bowl.",
+    "start": 74.76,
+    "end": 75.04
+  },
+  {
+    "word": "And",
+    "start": 76.36,
+    "end": 76.74
+  },
+  {
+    "word": "if",
+    "start": 76.74,
+    "end": 76.84
+  },
+  {
+    "word": "you",
+    "start": 76.84,
+    "end": 76.92
+  },
+  {
+    "word": "passed",
+    "start": 76.92,
+    "end": 77.1
+  },
+  {
+    "word": "out",
+    "start": 77.1,
+    "end": 77.32
+  },
+  {
+    "word": "from",
+    "start": 77.32,
+    "end": 77.48
+  },
+  {
+    "word": "blood",
+    "start": 77.48,
+    "end": 77.66
+  },
+  {
+    "word": "loss?",
+    "start": 77.66,
+    "end": 77.88
+  },
+  {
+    "word": "The",
+    "start": 78.72,
+    "end": 78.8
+  },
+  {
+    "word": "doctor",
+    "start": 78.8,
+    "end": 79.0
+  },
+  {
+    "word": "celebrated",
+    "start": 79.0,
+    "end": 79.42
+  },
+  {
+    "word": "because",
+    "start": 79.42,
+    "end": 79.76
+  },
+  {
+    "word": "your",
+    "start": 79.76,
+    "end": 79.9
+  },
+  {
+    "word": "fever",
+    "start": 79.9,
+    "end": 80.2
+  },
+  {
+    "word": "finally",
+    "start": 80.2,
+    "end": 80.58
+  },
+  {
+    "word": "went",
+    "start": 80.58,
+    "end": 80.78
+  },
+  {
+    "word": "down.",
+    "start": 80.78,
+    "end": 81.02
+  },
+  {
+    "word": "That",
+    "start": 81.5,
+    "end": 81.94
+  },
+  {
+    "word": "is",
+    "start": 81.94,
+    "end": 82.06
+  },
+  {
+    "word": "like",
+    "start": 82.06,
+    "end": 82.18
+  },
+  {
+    "word": "fixing",
+    "start": 82.18,
+    "end": 82.44
+  },
+  {
+    "word": "a",
+    "start": 82.44,
+    "end": 82.66
+  },
+  {
+    "word": "check",
+    "start": 82.66,
+    "end": 82.82
+  },
+  {
+    "word": "engine",
+    "start": 82.82,
+    "end": 83.04
+  },
+  {
+    "word": "light",
+    "start": 83.04,
+    "end": 83.3
+  },
+  {
+    "word": "by",
+    "start": 83.3,
+    "end": 83.46
+  },
+  {
+    "word": "draining",
+    "start": 83.46,
+    "end": 83.72
+  },
+  {
+    "word": "all",
+    "start": 83.72,
+    "end": 84.06
+  },
+  {
+    "word": "the",
+    "start": 84.06,
+    "end": 84.2
+  },
+  {
+    "word": "oil",
+    "start": 84.2,
+    "end": 84.38
+  },
+  {
+    "word": "out",
+    "start": 84.38,
+    "end": 84.56
+  },
+  {
+    "word": "of",
+    "start": 84.56,
+    "end": 84.6
+  },
+  {
+    "word": "your",
+    "start": 84.6,
+    "end": 84.7
+  },
+  {
+    "word": "car.",
+    "start": 84.7,
+    "end": 84.92
+  },
+  {
+    "word": "Number",
+    "start": 85.68,
+    "end": 85.68
+  },
+  {
+    "word": "3.",
+    "start": 85.68,
+    "end": 85.96
+  },
+  {
+    "word": "Medical",
+    "start": 86.74,
+    "end": 86.74
+  },
+  {
+    "word": "leeches.",
+    "start": 86.74,
+    "end": 87.12
+  },
+  {
+    "word": "When",
+    "start": 87.98,
+    "end": 87.98
+  },
+  {
+    "word": "knives",
+    "start": 87.98,
+    "end": 88.2
+  },
+  {
+    "word": "spelt",
+    "start": 88.2,
+    "end": 88.54
+  },
+  {
+    "word": "a",
+    "start": 88.54,
+    "end": 88.62
+  },
+  {
+    "word": "bit",
+    "start": 88.62,
+    "end": 88.74
+  },
+  {
+    "word": "too",
+    "start": 88.74,
+    "end": 88.88
+  },
+  {
+    "word": "aggressive,",
+    "start": 88.88,
+    "end": 89.16
+  },
+  {
+    "word": "physicians",
+    "start": 89.6,
+    "end": 89.82
+  },
+  {
+    "word": "turned",
+    "start": 89.82,
+    "end": 90.22
+  },
+  {
+    "word": "to",
+    "start": 90.22,
+    "end": 90.42
+  },
+  {
+    "word": "slimy,",
+    "start": 90.42,
+    "end": 91.0
+  },
+  {
+    "word": "blood",
+    "start": 91.1,
+    "end": 91.2
+  },
+  {
+    "word": "-sucking",
+    "start": 91.2,
+    "end": 91.64
+  },
+  {
+    "word": "swamp",
+    "start": 91.64,
+    "end": 91.98
+  },
+  {
+    "word": "worms.",
+    "start": 91.98,
+    "end": 92.34
+  },
+  {
+    "word": "They",
+    "start": 93.08,
+    "end": 93.22
+  },
+  {
+    "word": "slapped",
+    "start": 93.22,
+    "end": 93.38
+  },
+  {
+    "word": "leeches",
+    "start": 93.38,
+    "end": 93.82
+  },
+  {
+    "word": "onto",
+    "start": 93.82,
+    "end": 93.98
+  },
+  {
+    "word": "your",
+    "start": 93.98,
+    "end": 94.18
+  },
+  {
+    "word": "forehead,",
+    "start": 94.18,
+    "end": 94.38
+  },
+  {
+    "word": "your",
+    "start": 94.88,
+    "end": 94.92
+  },
+  {
+    "word": "gums,",
+    "start": 94.92,
+    "end": 95.28
+  },
+  {
+    "word": "and",
+    "start": 95.58,
+    "end": 95.74
+  },
+  {
+    "word": "even",
+    "start": 95.74,
+    "end": 95.86
+  },
+  {
+    "word": "places",
+    "start": 95.86,
+    "end": 96.08
+  },
+  {
+    "word": "the",
+    "start": 96.08,
+    "end": 96.34
+  },
+  {
+    "word": "sun",
+    "start": 96.34,
+    "end": 96.54
+  },
+  {
+    "word": "never",
+    "start": 96.54,
+    "end": 96.8
+  },
+  {
+    "word": "shines",
+    "start": 96.8,
+    "end": 97.0
+  },
+  {
+    "word": "to",
+    "start": 97.0,
+    "end": 97.28
+  },
+  {
+    "word": "suck",
+    "start": 97.28,
+    "end": 97.46
+  },
+  {
+    "word": "out",
+    "start": 97.46,
+    "end": 97.64
+  },
+  {
+    "word": "bad",
+    "start": 97.64,
+    "end": 97.8
+  },
+  {
+    "word": "humors.",
+    "start": 97.8,
+    "end": 98.22
+  },
+  {
+    "word": "Leeches",
+    "start": 98.88,
+    "end": 99.16
+  },
+  {
+    "word": "became",
+    "start": 99.16,
+    "end": 99.48
+  },
+  {
+    "word": "so",
+    "start": 99.48,
+    "end": 99.76
+  },
+  {
+    "word": "wildly",
+    "start": 99.76,
+    "end": 100.1
+  },
+  {
+    "word": "popular",
+    "start": 100.1,
+    "end": 100.66
+  },
+  {
+    "word": "in",
+    "start": 100.66,
+    "end": 100.82
+  },
+  {
+    "word": "medieval",
+    "start": 100.82,
+    "end": 100.96
+  },
+  {
+    "word": "Europe",
+    "start": 100.96,
+    "end": 101.38
+  },
+  {
+    "word": "that",
+    "start": 101.38,
+    "end": 101.74
+  },
+  {
+    "word": "they",
+    "start": 101.74,
+    "end": 101.86
+  },
+  {
+    "word": "nearly",
+    "start": 101.86,
+    "end": 102.02
+  },
+  {
+    "word": "went",
+    "start": 102.02,
+    "end": 102.24
+  },
+  {
+    "word": "extinct.",
+    "start": 102.24,
+    "end": 102.54
+  },
+  {
+    "word": "People",
+    "start": 103.36,
+    "end": 103.56
+  },
+  {
+    "word": "even",
+    "start": 103.56,
+    "end": 103.78
+  },
+  {
+    "word": "kept",
+    "start": 103.78,
+    "end": 104.02
+  },
+  {
+    "word": "jars",
+    "start": 104.02,
+    "end": 104.28
+  },
+  {
+    "word": "of",
+    "start": 104.28,
+    "end": 104.52
+  },
+  {
+    "word": "hungry",
+    "start": 104.52,
+    "end": 104.7
+  },
+  {
+    "word": "leeches",
+    "start": 104.7,
+    "end": 105.32
+  },
+  {
+    "word": "on",
+    "start": 105.32,
+    "end": 105.5
+  },
+  {
+    "word": "their",
+    "start": 105.5,
+    "end": 105.62
+  },
+  {
+    "word": "kitchen",
+    "start": 105.62,
+    "end": 105.8
+  },
+  {
+    "word": "counters",
+    "start": 105.8,
+    "end": 106.12
+  },
+  {
+    "word": "like",
+    "start": 106.12,
+    "end": 106.34
+  },
+  {
+    "word": "spicy",
+    "start": 106.34,
+    "end": 106.62
+  },
+  {
+    "word": "pickles.",
+    "start": 106.62,
+    "end": 107.26
+  },
+  {
+    "word": "The",
+    "start": 108.08,
+    "end": 108.38
+  },
+  {
+    "word": "funniest",
+    "start": 108.38,
+    "end": 108.76
+  },
+  {
+    "word": "part?",
+    "start": 108.76,
+    "end": 109.04
+  },
+  {
+    "word": "Modern",
+    "start": 109.72,
+    "end": 109.92
+  },
+  {
+    "word": "hospitals",
+    "start": 109.92,
+    "end": 110.26
+  },
+  {
+    "word": "actually",
+    "start": 110.26,
+    "end": 110.78
+  },
+  {
+    "word": "still",
+    "start": 110.78,
+    "end": 111.04
+  },
+  {
+    "word": "use",
+    "start": 111.04,
+    "end": 111.38
+  },
+  {
+    "word": "leeches",
+    "start": 111.38,
+    "end": 111.68
+  },
+  {
+    "word": "today",
+    "start": 111.68,
+    "end": 111.92
+  },
+  {
+    "word": "for",
+    "start": 111.92,
+    "end": 112.12
+  },
+  {
+    "word": "microsurgery,",
+    "start": 112.12,
+    "end": 112.82
+  },
+  {
+    "word": "meaning",
+    "start": 113.16,
+    "end": 113.46
+  },
+  {
+    "word": "medieval",
+    "start": 113.46,
+    "end": 114.02
+  },
+  {
+    "word": "doctors",
+    "start": 114.02,
+    "end": 114.58
+  },
+  {
+    "word": "accidentally",
+    "start": 114.58,
+    "end": 115.0
+  },
+  {
+    "word": "got",
+    "start": 115.0,
+    "end": 115.38
+  },
+  {
+    "word": "one",
+    "start": 115.38,
+    "end": 115.56
+  },
+  {
+    "word": "thing",
+    "start": 115.56,
+    "end": 115.76
+  },
+  {
+    "word": "right",
+    "start": 115.76,
+    "end": 116.0
+  },
+  {
+    "word": "by",
+    "start": 116.0,
+    "end": 116.36
+  },
+  {
+    "word": "pure,",
+    "start": 116.36,
+    "end": 116.72
+  },
+  {
+    "word": "blind",
+    "start": 117.0,
+    "end": 117.28
+  },
+  {
+    "word": "luck.",
+    "start": 117.28,
+    "end": 117.76
+  },
+  {
+    "word": "Number",
+    "start": 118.62,
+    "end": 118.62
+  },
+  {
+    "word": "4.",
+    "start": 118.62,
+    "end": 118.98
+  },
+  {
+    "word": "Euroscopy.",
+    "start": 119.42,
+    "end": 119.96
+  },
+  {
+    "word": "Before",
+    "start": 120.92,
+    "end": 120.92
+  },
+  {
+    "word": "blood",
+    "start": 120.92,
+    "end": 121.22
+  },
+  {
+    "word": "tests",
+    "start": 121.22,
+    "end": 121.42
+  },
+  {
+    "word": "existed,",
+    "start": 121.42,
+    "end": 121.98
+  },
+  {
+    "word": "a",
+    "start": 122.34,
+    "end": 122.4
+  },
+  {
+    "word": "doctor's",
+    "start": 122.4,
+    "end": 122.84
+  },
+  {
+    "word": "number",
+    "start": 122.84,
+    "end": 123.02
+  },
+  {
+    "word": "one",
+    "start": 123.02,
+    "end": 123.36
+  },
+  {
+    "word": "diagnostic",
+    "start": 123.36,
+    "end": 123.66
+  },
+  {
+    "word": "tool",
+    "start": 123.66,
+    "end": 124.16
+  },
+  {
+    "word": "was",
+    "start": 124.16,
+    "end": 124.36
+  },
+  {
+    "word": "a",
+    "start": 124.36,
+    "end": 124.48
+  },
+  {
+    "word": "glass",
+    "start": 124.48,
+    "end": 124.72
+  },
+  {
+    "word": "flask",
+    "start": 124.72,
+    "end": 125.02
+  },
+  {
+    "word": "of",
+    "start": 125.02,
+    "end": 125.36
+  },
+  {
+    "word": "your",
+    "start": 125.36,
+    "end": 125.48
+  },
+  {
+    "word": "morning",
+    "start": 125.48,
+    "end": 125.8
+  },
+  {
+    "word": "pee.",
+    "start": 125.8,
+    "end": 126.04
+  },
+  {
+    "word": "They",
+    "start": 126.64,
+    "end": 127.12
+  },
+  {
+    "word": "held",
+    "start": 127.12,
+    "end": 127.26
+  },
+  {
+    "word": "it",
+    "start": 127.26,
+    "end": 127.44
+  },
+  {
+    "word": "up",
+    "start": 127.44,
+    "end": 127.44
+  },
+  {
+    "word": "to",
+    "start": 127.44,
+    "end": 127.54
+  },
+  {
+    "word": "the",
+    "start": 127.54,
+    "end": 127.62
+  },
+  {
+    "word": "sunlight,",
+    "start": 127.62,
+    "end": 127.84
+  },
+  {
+    "word": "checking",
+    "start": 128.26,
+    "end": 128.42
+  },
+  {
+    "word": "the",
+    "start": 128.42,
+    "end": 128.64
+  },
+  {
+    "word": "color,",
+    "start": 128.64,
+    "end": 128.86
+  },
+  {
+    "word": "the",
+    "start": 129.2,
+    "end": 129.24
+  },
+  {
+    "word": "smell,",
+    "start": 129.24,
+    "end": 129.46
+  },
+  {
+    "word": "and",
+    "start": 129.84,
+    "end": 129.9
+  },
+  {
+    "word": "the",
+    "start": 129.9,
+    "end": 129.9
+  },
+  {
+    "word": "sediment",
+    "start": 129.9,
+    "end": 130.32
+  },
+  {
+    "word": "floating",
+    "start": 130.32,
+    "end": 130.52
+  },
+  {
+    "word": "at",
+    "start": 130.52,
+    "end": 130.76
+  },
+  {
+    "word": "the",
+    "start": 130.76,
+    "end": 130.82
+  },
+  {
+    "word": "bottom.",
+    "start": 130.82,
+    "end": 131.08
+  },
+  {
+    "word": "And",
+    "start": 131.92,
+    "end": 132.52
+  },
+  {
+    "word": "when",
+    "start": 132.52,
+    "end": 132.64
+  },
+  {
+    "word": "looking",
+    "start": 132.64,
+    "end": 132.9
+  },
+  {
+    "word": "wasn't",
+    "start": 132.9,
+    "end": 133.34
+  },
+  {
+    "word": "enough,",
+    "start": 133.34,
+    "end": 133.6
+  },
+  {
+    "word": "the",
+    "start": 134.28,
+    "end": 134.44
+  },
+  {
+    "word": "doctor",
+    "start": 134.44,
+    "end": 134.76
+  },
+  {
+    "word": "dipped",
+    "start": 134.76,
+    "end": 134.94
+  },
+  {
+    "word": "a",
+    "start": 134.94,
+    "end": 135.12
+  },
+  {
+    "word": "finger",
+    "start": 135.12,
+    "end": 135.44
+  },
+  {
+    "word": "in",
+    "start": 135.44,
+    "end": 135.64
+  },
+  {
+    "word": "and",
+    "start": 135.64,
+    "end": 135.74
+  },
+  {
+    "word": "tasted",
+    "start": 135.74,
+    "end": 135.98
+  },
+  {
+    "word": "it.",
+    "start": 135.98,
+    "end": 136.32
+  },
+  {
+    "word": "If",
+    "start": 136.32,
+    "end": 136.92
+  },
+  {
+    "word": "it",
+    "start": 136.92,
+    "end": 137.22
+  },
+  {
+    "word": "tasted",
+    "start": 137.22,
+    "end": 137.42
+  },
+  {
+    "word": "sweet",
+    "start": 137.42,
+    "end": 137.78
+  },
+  {
+    "word": "like",
+    "start": 137.78,
+    "end": 138.0
+  },
+  {
+    "word": "honey,",
+    "start": 138.0,
+    "end": 138.22
+  },
+  {
+    "word": "congratulations,",
+    "start": 138.54,
+    "end": 138.82
+  },
+  {
+    "word": "you",
+    "start": 139.6,
+    "end": 139.68
+  },
+  {
+    "word": "had",
+    "start": 139.68,
+    "end": 139.9
+  },
+  {
+    "word": "diabetes.",
+    "start": 139.9,
+    "end": 140.18
+  },
+  {
+    "word": "Honestly,",
+    "start": 141.24,
+    "end": 141.56
+  },
+  {
+    "word": "at",
+    "start": 141.78,
+    "end": 141.84
+  },
+  {
+    "word": "that",
+    "start": 141.84,
+    "end": 141.96
+  },
+  {
+    "word": "point,",
+    "start": 141.96,
+    "end": 142.26
+  },
+  {
+    "word": "I",
+    "start": 142.56,
+    "end": 142.64
+  },
+  {
+    "word": "think",
+    "start": 142.64,
+    "end": 142.78
+  },
+  {
+    "word": "the",
+    "start": 142.78,
+    "end": 142.88
+  },
+  {
+    "word": "doctor",
+    "start": 142.88,
+    "end": 143.14
+  },
+  {
+    "word": "needed",
+    "start": 143.14,
+    "end": 143.32
+  },
+  {
+    "word": "to",
+    "start": 143.32,
+    "end": 143.48
+  },
+  {
+    "word": "raise",
+    "start": 143.48,
+    "end": 143.66
+  },
+  {
+    "word": "way",
+    "start": 143.66,
+    "end": 144.06
+  },
+  {
+    "word": "more",
+    "start": 144.06,
+    "end": 144.42
+  },
+  {
+    "word": "than",
+    "start": 144.42,
+    "end": 144.58
+  },
+  {
+    "word": "the",
+    "start": 144.58,
+    "end": 144.62
+  },
+  {
+    "word": "patient",
+    "start": 144.62,
+    "end": 144.9
+  },
+  {
+    "word": "needed",
+    "start": 144.9,
+    "end": 145.18
+  },
+  {
+    "word": "a",
+    "start": 145.18,
+    "end": 145.3
+  },
+  {
+    "word": "prescription.",
+    "start": 145.3,
+    "end": 145.58
+  },
+  {
+    "word": "Number",
+    "start": 146.38,
+    "end": 146.48
+  },
+  {
+    "word": "5.",
+    "start": 146.48,
+    "end": 146.86
+  },
+  {
+    "word": "Animal",
+    "start": 147.44,
+    "end": 147.44
+  },
+  {
+    "word": "dung",
+    "start": 147.44,
+    "end": 147.78
+  },
+  {
+    "word": "ointments.",
+    "start": 147.78,
+    "end": 148.32
+  },
+  {
+    "word": "Got",
+    "start": 148.84,
+    "end": 149.04
+  },
+  {
+    "word": "a",
+    "start": 149.04,
+    "end": 149.14
+  },
+  {
+    "word": "nasty",
+    "start": 149.14,
+    "end": 149.36
+  },
+  {
+    "word": "cut",
+    "start": 149.36,
+    "end": 149.76
+  },
+  {
+    "word": "from",
+    "start": 149.76,
+    "end": 149.92
+  },
+  {
+    "word": "a",
+    "start": 149.92,
+    "end": 150.0
+  },
+  {
+    "word": "rusty",
+    "start": 150.0,
+    "end": 150.18
+  },
+  {
+    "word": "sword",
+    "start": 150.18,
+    "end": 150.6
+  },
+  {
+    "word": "or",
+    "start": 150.6,
+    "end": 150.74
+  },
+  {
+    "word": "a",
+    "start": 150.74,
+    "end": 150.86
+  },
+  {
+    "word": "raging",
+    "start": 150.86,
+    "end": 151.12
+  },
+  {
+    "word": "skin",
+    "start": 151.12,
+    "end": 151.46
+  },
+  {
+    "word": "rash?",
+    "start": 151.46,
+    "end": 151.7
+  },
+  {
+    "word": "Don't",
+    "start": 152.44,
+    "end": 152.72
+  },
+  {
+    "word": "worry,",
+    "start": 152.72,
+    "end": 152.98
+  },
+  {
+    "word": "the",
+    "start": 153.4,
+    "end": 153.54
+  },
+  {
+    "word": "village",
+    "start": 153.54,
+    "end": 153.72
+  },
+  {
+    "word": "apothecary",
+    "start": 153.72,
+    "end": 154.32
+  },
+  {
+    "word": "has",
+    "start": 154.32,
+    "end": 154.52
+  },
+  {
+    "word": "a",
+    "start": 154.52,
+    "end": 154.62
+  },
+  {
+    "word": "fresh",
+    "start": 154.62,
+    "end": 154.78
+  },
+  {
+    "word": "batch",
+    "start": 154.78,
+    "end": 155.04
+  },
+  {
+    "word": "of",
+    "start": 155.04,
+    "end": 155.24
+  },
+  {
+    "word": "warm",
+    "start": 155.24,
+    "end": 155.42
+  },
+  {
+    "word": "pigeon,",
+    "start": 155.42,
+    "end": 155.72
+  },
+  {
+    "word": "dog,",
+    "start": 156.04,
+    "end": 156.2
+  },
+  {
+    "word": "or",
+    "start": 156.44,
+    "end": 156.44
+  },
+  {
+    "word": "cow",
+    "start": 156.44,
+    "end": 156.66
+  },
+  {
+    "word": "manure",
+    "start": 156.66,
+    "end": 156.88
+  },
+  {
+    "word": "mixed",
+    "start": 156.88,
+    "end": 157.26
+  },
+  {
+    "word": "with",
+    "start": 157.26,
+    "end": 157.44
+  },
+  {
+    "word": "wine",
+    "start": 157.44,
+    "end": 157.64
+  },
+  {
+    "word": "and",
+    "start": 157.64,
+    "end": 157.9
+  },
+  {
+    "word": "honey.",
+    "start": 157.9,
+    "end": 158.06
+  },
+  {
+    "word": "They",
+    "start": 159.04,
+    "end": 159.42
+  },
+  {
+    "word": "literally",
+    "start": 159.42,
+    "end": 159.64
+  },
+  {
+    "word": "packed",
+    "start": 159.64,
+    "end": 159.94
+  },
+  {
+    "word": "literal",
+    "start": 159.94,
+    "end": 160.36
+  },
+  {
+    "word": "feces",
+    "start": 160.36,
+    "end": 160.7
+  },
+  {
+    "word": "straight",
+    "start": 160.7,
+    "end": 161.12
+  },
+  {
+    "word": "into",
+    "start": 161.12,
+    "end": 161.32
+  },
+  {
+    "word": "open",
+    "start": 161.32,
+    "end": 161.66
+  },
+  {
+    "word": "bleeding",
+    "start": 161.66,
+    "end": 162.0
+  },
+  {
+    "word": "wounds",
+    "start": 162.0,
+    "end": 162.34
+  },
+  {
+    "word": "to",
+    "start": 162.34,
+    "end": 162.6
+  },
+  {
+    "word": "keep",
+    "start": 162.6,
+    "end": 162.74
+  },
+  {
+    "word": "them",
+    "start": 162.74,
+    "end": 162.92
+  },
+  {
+    "word": "moist.",
+    "start": 162.92,
+    "end": 163.16
+  },
+  {
+    "word": "Spoiler",
+    "start": 163.72,
+    "end": 164.28
+  },
+  {
+    "word": "alert,",
+    "start": 164.28,
+    "end": 164.62
+  },
+  {
+    "word": "packing",
+    "start": 164.92,
+    "end": 165.26
+  },
+  {
+    "word": "bacteria",
+    "start": 165.26,
+    "end": 165.68
+  },
+  {
+    "word": "ridden",
+    "start": 165.68,
+    "end": 166.06
+  },
+  {
+    "word": "poop",
+    "start": 166.06,
+    "end": 166.26
+  },
+  {
+    "word": "into",
+    "start": 166.26,
+    "end": 166.58
+  },
+  {
+    "word": "a",
+    "start": 166.58,
+    "end": 166.68
+  },
+  {
+    "word": "cut",
+    "start": 166.68,
+    "end": 166.88
+  },
+  {
+    "word": "is",
+    "start": 166.88,
+    "end": 167.2
+  },
+  {
+    "word": "a",
+    "start": 167.2,
+    "end": 167.26
+  },
+  {
+    "word": "fantastic",
+    "start": 167.26,
+    "end": 167.56
+  },
+  {
+    "word": "speedrun",
+    "start": 167.56,
+    "end": 168.22
+  },
+  {
+    "word": "strategy",
+    "start": 168.22,
+    "end": 168.52
+  },
+  {
+    "word": "for",
+    "start": 168.52,
+    "end": 168.82
+  },
+  {
+    "word": "gangrene",
+    "start": 168.82,
+    "end": 169.22
+  },
+  {
+    "word": "and",
+    "start": 169.22,
+    "end": 169.36
+  },
+  {
+    "word": "tetanus.",
+    "start": 169.36,
+    "end": 169.74
+  },
+  {
+    "word": "Who",
+    "start": 170.52,
+    "end": 170.68
+  },
+  {
+    "word": "could",
+    "start": 170.68,
+    "end": 170.88
+  },
+  {
+    "word": "have",
+    "start": 170.88,
+    "end": 171.0
+  },
+  {
+    "word": "possibly",
+    "start": 171.0,
+    "end": 171.32
+  },
+  {
+    "word": "seen",
+    "start": 171.32,
+    "end": 171.7
+  },
+  {
+    "word": "that",
+    "start": 171.7,
+    "end": 171.88
+  },
+  {
+    "word": "coming?",
+    "start": 171.88,
+    "end": 172.12
+  },
+  {
+    "word": "Number",
+    "start": 172.78,
+    "end": 172.84
+  },
+  {
+    "word": "6.",
+    "start": 172.84,
+    "end": 173.12
+  },
+  {
+    "word": "Liquid",
+    "start": 173.66,
+    "end": 173.88
+  },
+  {
+    "word": "mercury.",
+    "start": 173.88,
+    "end": 174.26
+  },
+  {
+    "word": "Alchemy",
+    "start": 175.18,
+    "end": 175.48
+  },
+  {
+    "word": "was",
+    "start": 175.48,
+    "end": 175.74
+  },
+  {
+    "word": "huge",
+    "start": 175.74,
+    "end": 176.0
+  },
+  {
+    "word": "in",
+    "start": 176.0,
+    "end": 176.2
+  },
+  {
+    "word": "the",
+    "start": 176.2,
+    "end": 176.28
+  },
+  {
+    "word": "Middle",
+    "start": 176.28,
+    "end": 176.42
+  },
+  {
+    "word": "Ages,",
+    "start": 176.42,
+    "end": 176.7
+  },
+  {
+    "word": "and",
+    "start": 177.02,
+    "end": 177.12
+  },
+  {
+    "word": "nothing",
+    "start": 177.12,
+    "end": 177.42
+  },
+  {
+    "word": "looked",
+    "start": 177.42,
+    "end": 177.6
+  },
+  {
+    "word": "more",
+    "start": 177.6,
+    "end": 177.82
+  },
+  {
+    "word": "magical",
+    "start": 177.82,
+    "end": 178.16
+  },
+  {
+    "word": "than",
+    "start": 178.16,
+    "end": 178.42
+  },
+  {
+    "word": "shiny,",
+    "start": 178.42,
+    "end": 178.66
+  },
+  {
+    "word": "liquid,",
+    "start": 178.94,
+    "end": 179.32
+  },
+  {
+    "word": "quick",
+    "start": 179.62,
+    "end": 179.76
+  },
+  {
+    "word": "silver.",
+    "start": 179.76,
+    "end": 180.0
+  },
+  {
+    "word": "Doctors",
+    "start": 180.76,
+    "end": 181.06
+  },
+  {
+    "word": "prescribed",
+    "start": 181.06,
+    "end": 181.4
+  },
+  {
+    "word": "mercury",
+    "start": 181.4,
+    "end": 181.64
+  },
+  {
+    "word": "pills,",
+    "start": 181.64,
+    "end": 182.08
+  },
+  {
+    "word": "mercury",
+    "start": 182.42,
+    "end": 182.58
+  },
+  {
+    "word": "ointments,",
+    "start": 182.58,
+    "end": 183.12
+  },
+  {
+    "word": "and",
+    "start": 183.28,
+    "end": 183.38
+  },
+  {
+    "word": "steaming",
+    "start": 183.38,
+    "end": 183.74
+  },
+  {
+    "word": "mercury",
+    "start": 183.74,
+    "end": 184.08
+  },
+  {
+    "word": "baths",
+    "start": 184.08,
+    "end": 184.36
+  },
+  {
+    "word": "for",
+    "start": 184.36,
+    "end": 184.6
+  },
+  {
+    "word": "syphilis",
+    "start": 184.6,
+    "end": 184.94
+  },
+  {
+    "word": "and",
+    "start": 184.94,
+    "end": 185.14
+  },
+  {
+    "word": "skin",
+    "start": 185.14,
+    "end": 185.36
+  },
+  {
+    "word": "infections.",
+    "start": 185.36,
+    "end": 185.72
+  },
+  {
+    "word": "Patients",
+    "start": 186.62,
+    "end": 186.88
+  },
+  {
+    "word": "didn't",
+    "start": 186.88,
+    "end": 187.28
+  },
+  {
+    "word": "just",
+    "start": 187.28,
+    "end": 187.44
+  },
+  {
+    "word": "rub",
+    "start": 187.44,
+    "end": 187.62
+  },
+  {
+    "word": "it",
+    "start": 187.62,
+    "end": 187.74
+  },
+  {
+    "word": "on",
+    "start": 187.74,
+    "end": 187.82
+  },
+  {
+    "word": "their",
+    "start": 187.82,
+    "end": 187.96
+  },
+  {
+    "word": "skin,",
+    "start": 187.96,
+    "end": 188.2
+  },
+  {
+    "word": "they",
+    "start": 188.46,
+    "end": 188.54
+  },
+  {
+    "word": "swallowed",
+    "start": 188.54,
+    "end": 188.86
+  },
+  {
+    "word": "it.",
+    "start": 188.86,
+    "end": 189.16
+  },
+  {
+    "word": "Your",
+    "start": 189.86,
+    "end": 190.34
+  },
+  {
+    "word": "teeth",
+    "start": 190.34,
+    "end": 190.74
+  },
+  {
+    "word": "fell",
+    "start": 190.74,
+    "end": 190.96
+  },
+  {
+    "word": "out,",
+    "start": 190.96,
+    "end": 191.18
+  },
+  {
+    "word": "your",
+    "start": 191.52,
+    "end": 191.54
+  },
+  {
+    "word": "kidneys",
+    "start": 191.54,
+    "end": 191.76
+  },
+  {
+    "word": "shut",
+    "start": 191.76,
+    "end": 192.08
+  },
+  {
+    "word": "down,",
+    "start": 192.08,
+    "end": 192.36
+  },
+  {
+    "word": "and",
+    "start": 192.64,
+    "end": 192.7
+  },
+  {
+    "word": "your",
+    "start": 192.7,
+    "end": 192.82
+  },
+  {
+    "word": "brain",
+    "start": 192.82,
+    "end": 193.08
+  },
+  {
+    "word": "turned",
+    "start": 193.08,
+    "end": 193.3
+  },
+  {
+    "word": "into",
+    "start": 193.3,
+    "end": 193.5
+  },
+  {
+    "word": "Swiss",
+    "start": 193.5,
+    "end": 193.7
+  },
+  {
+    "word": "cheese.",
+    "start": 193.7,
+    "end": 194.04
+  },
+  {
+    "word": "But",
+    "start": 194.5,
+    "end": 194.52
+  },
+  {
+    "word": "hey,",
+    "start": 194.52,
+    "end": 194.68
+  },
+  {
+    "word": "at",
+    "start": 194.92,
+    "end": 195.08
+  },
+  {
+    "word": "least",
+    "start": 195.08,
+    "end": 195.22
+  },
+  {
+    "word": "your",
+    "start": 195.22,
+    "end": 195.4
+  },
+  {
+    "word": "rash",
+    "start": 195.4,
+    "end": 195.62
+  },
+  {
+    "word": "stopped",
+    "start": 195.62,
+    "end": 195.98
+  },
+  {
+    "word": "itching",
+    "start": 195.98,
+    "end": 196.18
+  },
+  {
+    "word": "because",
+    "start": 196.18,
+    "end": 196.56
+  },
+  {
+    "word": "you",
+    "start": 196.56,
+    "end": 196.74
+  },
+  {
+    "word": "were",
+    "start": 196.74,
+    "end": 196.84
+  },
+  {
+    "word": "dead.",
+    "start": 196.84,
+    "end": 197.1
+  },
+  {
+    "word": "Number",
+    "start": 198.0,
+    "end": 198.0
+  },
+  {
+    "word": "7.",
+    "start": 198.0,
+    "end": 198.3
+  },
+  {
+    "word": "Teriac",
+    "start": 198.88,
+    "end": 199.22
+  },
+  {
+    "word": "and",
+    "start": 199.22,
+    "end": 199.42
+  },
+  {
+    "word": "Viper",
+    "start": 199.42,
+    "end": 199.64
+  },
+  {
+    "word": "flesh.",
+    "start": 199.64,
+    "end": 200.02
+  },
+  {
+    "word": "If",
+    "start": 201.16,
+    "end": 201.18
+  },
+  {
+    "word": "you",
+    "start": 201.18,
+    "end": 201.3
+  },
+  {
+    "word": "were",
+    "start": 201.3,
+    "end": 201.4
+  },
+  {
+    "word": "rich",
+    "start": 201.4,
+    "end": 201.6
+  },
+  {
+    "word": "enough",
+    "start": 201.6,
+    "end": 201.8
+  },
+  {
+    "word": "to",
+    "start": 201.8,
+    "end": 201.96
+  },
+  {
+    "word": "afford",
+    "start": 201.96,
+    "end": 202.2
+  },
+  {
+    "word": "luxury",
+    "start": 202.2,
+    "end": 202.44
+  },
+  {
+    "word": "medicine,",
+    "start": 202.44,
+    "end": 202.9
+  },
+  {
+    "word": "you",
+    "start": 203.36,
+    "end": 203.4
+  },
+  {
+    "word": "bought",
+    "start": 203.4,
+    "end": 203.64
+  },
+  {
+    "word": "Theriac,",
+    "start": 203.64,
+    "end": 204.48
+  },
+  {
+    "word": "a",
+    "start": 204.8,
+    "end": 204.96
+  },
+  {
+    "word": "60",
+    "start": 204.96,
+    "end": 205.22
+  },
+  {
+    "word": "ingredient",
+    "start": 205.22,
+    "end": 205.64
+  },
+  {
+    "word": "sludge",
+    "start": 205.64,
+    "end": 206.2
+  },
+  {
+    "word": "made",
+    "start": 206.2,
+    "end": 206.34
+  },
+  {
+    "word": "from",
+    "start": 206.34,
+    "end": 206.54
+  },
+  {
+    "word": "opium,",
+    "start": 206.54,
+    "end": 206.8
+  },
+  {
+    "word": "cinnamon,",
+    "start": 207.2,
+    "end": 207.42
+  },
+  {
+    "word": "honey,",
+    "start": 207.84,
+    "end": 207.98
+  },
+  {
+    "word": "and",
+    "start": 208.28,
+    "end": 208.36
+  },
+  {
+    "word": "chopped",
+    "start": 208.36,
+    "end": 208.56
+  },
+  {
+    "word": "up",
+    "start": 208.56,
+    "end": 208.84
+  },
+  {
+    "word": "venomous",
+    "start": 208.84,
+    "end": 209.26
+  },
+  {
+    "word": "vipers.",
+    "start": 209.26,
+    "end": 209.56
+  },
+  {
+    "word": "The",
+    "start": 210.28,
+    "end": 210.36
+  },
+  {
+    "word": "logic",
+    "start": 210.36,
+    "end": 210.62
+  },
+  {
+    "word": "was",
+    "start": 210.62,
+    "end": 210.82
+  },
+  {
+    "word": "pure",
+    "start": 210.82,
+    "end": 211.08
+  },
+  {
+    "word": "medieval",
+    "start": 211.08,
+    "end": 211.34
+  },
+  {
+    "word": "poetry,",
+    "start": 211.34,
+    "end": 211.8
+  },
+  {
+    "word": "since",
+    "start": 212.14,
+    "end": 212.36
+  },
+  {
+    "word": "a",
+    "start": 212.36,
+    "end": 212.48
+  },
+  {
+    "word": "snake's",
+    "start": 212.48,
+    "end": 212.84
+  },
+  {
+    "word": "venom",
+    "start": 212.84,
+    "end": 213.02
+  },
+  {
+    "word": "can",
+    "start": 213.02,
+    "end": 213.24
+  },
+  {
+    "word": "kill",
+    "start": 213.24,
+    "end": 213.48
+  },
+  {
+    "word": "you,",
+    "start": 213.48,
+    "end": 213.7
+  },
+  {
+    "word": "eating",
+    "start": 214.0,
+    "end": 214.2
+  },
+  {
+    "word": "the",
+    "start": 214.2,
+    "end": 214.42
+  },
+  {
+    "word": "snake",
+    "start": 214.42,
+    "end": 214.66
+  },
+  {
+    "word": "must",
+    "start": 214.66,
+    "end": 214.96
+  },
+  {
+    "word": "obviously",
+    "start": 214.96,
+    "end": 215.38
+  },
+  {
+    "word": "make",
+    "start": 215.38,
+    "end": 215.82
+  },
+  {
+    "word": "you",
+    "start": 215.82,
+    "end": 216.02
+  },
+  {
+    "word": "invincible",
+    "start": 216.02,
+    "end": 216.36
+  },
+  {
+    "word": "against",
+    "start": 216.36,
+    "end": 216.86
+  },
+  {
+    "word": "poison.",
+    "start": 216.86,
+    "end": 217.08
+  },
+  {
+    "word": "It",
+    "start": 217.08,
+    "end": 217.96
+  },
+  {
+    "word": "took",
+    "start": 217.96,
+    "end": 219.02
+  },
+  {
+    "word": "up",
+    "start": 219.02,
+    "end": 219.16
+  },
+  {
+    "word": "to",
+    "start": 219.16,
+    "end": 219.3
+  },
+  {
+    "word": "12",
+    "start": 219.3,
+    "end": 219.58
+  },
+  {
+    "word": "years",
+    "start": 219.58,
+    "end": 219.86
+  },
+  {
+    "word": "to",
+    "start": 219.86,
+    "end": 220.06
+  },
+  {
+    "word": "ferment",
+    "start": 220.06,
+    "end": 220.2
+  },
+  {
+    "word": "in",
+    "start": 220.2,
+    "end": 220.52
+  },
+  {
+    "word": "jars,",
+    "start": 220.52,
+    "end": 220.76
+  },
+  {
+    "word": "which",
+    "start": 221.28,
+    "end": 221.44
+  },
+  {
+    "word": "meant",
+    "start": 221.44,
+    "end": 221.58
+  },
+  {
+    "word": "by",
+    "start": 221.58,
+    "end": 221.74
+  },
+  {
+    "word": "the",
+    "start": 221.74,
+    "end": 221.82
+  },
+  {
+    "word": "time",
+    "start": 221.82,
+    "end": 221.96
+  },
+  {
+    "word": "your",
+    "start": 221.96,
+    "end": 222.14
+  },
+  {
+    "word": "medicine",
+    "start": 222.14,
+    "end": 222.42
+  },
+  {
+    "word": "was",
+    "start": 222.42,
+    "end": 222.68
+  },
+  {
+    "word": "ready,",
+    "start": 222.68,
+    "end": 222.94
+  },
+  {
+    "word": "you",
+    "start": 223.36,
+    "end": 223.38
+  },
+  {
+    "word": "had",
+    "start": 223.38,
+    "end": 223.52
+  },
+  {
+    "word": "already",
+    "start": 223.52,
+    "end": 223.78
+  },
+  {
+    "word": "died",
+    "start": 223.78,
+    "end": 224.16
+  },
+  {
+    "word": "of",
+    "start": 224.16,
+    "end": 224.34
+  },
+  {
+    "word": "old",
+    "start": 224.34,
+    "end": 224.46
+  },
+  {
+    "word": "age.",
+    "start": 224.46,
+    "end": 224.74
+  },
+  {
+    "word": "Number",
+    "start": 225.42,
+    "end": 225.52
+  },
+  {
+    "word": "8.",
+    "start": 225.52,
+    "end": 225.82
+  },
+  {
+    "word": "Crushed",
+    "start": 226.34,
+    "end": 226.52
+  },
+  {
+    "word": "gemstones.",
+    "start": 226.52,
+    "end": 227.12
+  },
+  {
+    "word": "When",
+    "start": 227.9,
+    "end": 228.06
+  },
+  {
+    "word": "Pope",
+    "start": 228.06,
+    "end": 228.2
+  },
+  {
+    "word": "Clement",
+    "start": 228.2,
+    "end": 228.48
+  },
+  {
+    "word": "VII",
+    "start": 228.48,
+    "end": 228.9
+  },
+  {
+    "word": "fell",
+    "start": 228.9,
+    "end": 229.14
+  },
+  {
+    "word": "gravely",
+    "start": 229.14,
+    "end": 229.52
+  },
+  {
+    "word": "ill",
+    "start": 229.52,
+    "end": 229.66
+  },
+  {
+    "word": "in",
+    "start": 229.66,
+    "end": 229.82
+  },
+  {
+    "word": "5034,",
+    "start": 229.82,
+    "end": 230.44
+  },
+  {
+    "word": "his",
+    "start": 230.96,
+    "end": 231.1
+  },
+  {
+    "word": "doctors",
+    "start": 231.1,
+    "end": 231.44
+  },
+  {
+    "word": "fed",
+    "start": 231.44,
+    "end": 231.72
+  },
+  {
+    "word": "him",
+    "start": 231.72,
+    "end": 231.9
+  },
+  {
+    "word": "14",
+    "start": 231.9,
+    "end": 232.18
+  },
+  {
+    "word": "spoonfuls",
+    "start": 232.18,
+    "end": 233.1
+  },
+  {
+    "word": "of",
+    "start": 233.1,
+    "end": 233.16
+  },
+  {
+    "word": "ground",
+    "start": 233.16,
+    "end": 233.38
+  },
+  {
+    "word": "up",
+    "start": 233.38,
+    "end": 233.58
+  },
+  {
+    "word": "diamonds,",
+    "start": 233.58,
+    "end": 233.86
+  },
+  {
+    "word": "emerald,",
+    "start": 234.2,
+    "end": 234.52
+  },
+  {
+    "word": "and",
+    "start": 234.8,
+    "end": 234.88
+  },
+  {
+    "word": "sapphires.",
+    "start": 234.88,
+    "end": 235.52
+  },
+  {
+    "word": "Instead",
+    "start": 236.62,
+    "end": 237.14
+  },
+  {
+    "word": "of",
+    "start": 237.14,
+    "end": 237.32
+  },
+  {
+    "word": "curing",
+    "start": 237.32,
+    "end": 237.54
+  },
+  {
+    "word": "his",
+    "start": 237.54,
+    "end": 237.72
+  },
+  {
+    "word": "stomach",
+    "start": 237.72,
+    "end": 237.94
+  },
+  {
+    "word": "ache,",
+    "start": 237.94,
+    "end": 238.3
+  },
+  {
+    "word": "the",
+    "start": 238.56,
+    "end": 238.64
+  },
+  {
+    "word": "microscopic",
+    "start": 238.64,
+    "end": 238.96
+  },
+  {
+    "word": "diamond",
+    "start": 238.96,
+    "end": 239.48
+  },
+  {
+    "word": "dust",
+    "start": 239.48,
+    "end": 239.8
+  },
+  {
+    "word": "shredded",
+    "start": 239.8,
+    "end": 240.16
+  },
+  {
+    "word": "his",
+    "start": 240.16,
+    "end": 240.42
+  },
+  {
+    "word": "digestive",
+    "start": 240.42,
+    "end": 240.6
+  },
+  {
+    "word": "tract",
+    "start": 240.6,
+    "end": 241.02
+  },
+  {
+    "word": "like",
+    "start": 241.02,
+    "end": 241.32
+  },
+  {
+    "word": "tiny",
+    "start": 241.32,
+    "end": 241.54
+  },
+  {
+    "word": "razor",
+    "start": 241.54,
+    "end": 241.92
+  },
+  {
+    "word": "blades.",
+    "start": 241.92,
+    "end": 242.36
+  },
+  {
+    "word": "The",
+    "start": 243.18,
+    "end": 243.42
+  },
+  {
+    "word": "treatment",
+    "start": 243.42,
+    "end": 243.6
+  },
+  {
+    "word": "cost",
+    "start": 243.6,
+    "end": 243.88
+  },
+  {
+    "word": "the",
+    "start": 243.88,
+    "end": 244.06
+  },
+  {
+    "word": "equivalent",
+    "start": 244.06,
+    "end": 244.36
+  },
+  {
+    "word": "of",
+    "start": 244.36,
+    "end": 244.6
+  },
+  {
+    "word": "a",
+    "start": 244.6,
+    "end": 244.68
+  },
+  {
+    "word": "small",
+    "start": 244.68,
+    "end": 244.86
+  },
+  {
+    "word": "kingdom",
+    "start": 244.86,
+    "end": 245.16
+  },
+  {
+    "word": "and",
+    "start": 245.16,
+    "end": 245.64
+  },
+  {
+    "word": "killed",
+    "start": 245.64,
+    "end": 245.8
+  },
+  {
+    "word": "him",
+    "start": 245.8,
+    "end": 246.0
+  },
+  {
+    "word": "faster",
+    "start": 246.0,
+    "end": 246.28
+  },
+  {
+    "word": "than",
+    "start": 246.28,
+    "end": 246.6
+  },
+  {
+    "word": "the",
+    "start": 246.6,
+    "end": 246.7
+  },
+  {
+    "word": "illness",
+    "start": 246.7,
+    "end": 246.88
+  },
+  {
+    "word": "ever",
+    "start": 246.88,
+    "end": 247.22
+  },
+  {
+    "word": "could.",
+    "start": 247.22,
+    "end": 247.5
+  },
+  {
+    "word": "Truly,",
+    "start": 248.16,
+    "end": 248.6
+  },
+  {
+    "word": "a",
+    "start": 248.68,
+    "end": 248.86
+  },
+  {
+    "word": "royal",
+    "start": 248.86,
+    "end": 249.1
+  },
+  {
+    "word": "scam.",
+    "start": 249.1,
+    "end": 249.46
+  },
+  {
+    "word": "Number",
+    "start": 250.2,
+    "end": 250.32
+  },
+  {
+    "word": "9.",
+    "start": 250.32,
+    "end": 250.68
+  },
+  {
+    "word": "Dead",
+    "start": 251.2,
+    "end": 251.22
+  },
+  {
+    "word": "mouse",
+    "start": 251.22,
+    "end": 251.42
+  },
+  {
+    "word": "toothpaste.",
+    "start": 251.42,
+    "end": 252.02
+  },
+  {
+    "word": "Having",
+    "start": 252.72,
+    "end": 252.92
+  },
+  {
+    "word": "a",
+    "start": 252.92,
+    "end": 253.02
+  },
+  {
+    "word": "toothache",
+    "start": 253.02,
+    "end": 253.34
+  },
+  {
+    "word": "in",
+    "start": 253.34,
+    "end": 253.48
+  },
+  {
+    "word": "medieval",
+    "start": 253.48,
+    "end": 253.62
+  },
+  {
+    "word": "England",
+    "start": 253.62,
+    "end": 253.96
+  },
+  {
+    "word": "was",
+    "start": 253.96,
+    "end": 254.22
+  },
+  {
+    "word": "pure",
+    "start": 254.22,
+    "end": 254.52
+  },
+  {
+    "word": "nightmare",
+    "start": 254.52,
+    "end": 254.94
+  },
+  {
+    "word": "fuel",
+    "start": 254.94,
+    "end": 255.38
+  },
+  {
+    "word": "because",
+    "start": 255.38,
+    "end": 255.66
+  },
+  {
+    "word": "there",
+    "start": 255.66,
+    "end": 255.82
+  },
+  {
+    "word": "was",
+    "start": 255.82,
+    "end": 255.94
+  },
+  {
+    "word": "no",
+    "start": 255.94,
+    "end": 256.14
+  },
+  {
+    "word": "anesthesia.",
+    "start": 256.14,
+    "end": 256.4
+  },
+  {
+    "word": "So",
+    "start": 257.42,
+    "end": 257.56
+  },
+  {
+    "word": "folk",
+    "start": 257.56,
+    "end": 257.72
+  },
+  {
+    "word": "healers",
+    "start": 257.72,
+    "end": 258.08
+  },
+  {
+    "word": "recommended",
+    "start": 258.08,
+    "end": 258.44
+  },
+  {
+    "word": "cutting",
+    "start": 258.44,
+    "end": 258.76
+  },
+  {
+    "word": "a",
+    "start": 258.76,
+    "end": 258.94
+  },
+  {
+    "word": "dead",
+    "start": 258.94,
+    "end": 259.12
+  },
+  {
+    "word": "mouse",
+    "start": 259.12,
+    "end": 259.36
+  },
+  {
+    "word": "in",
+    "start": 259.36,
+    "end": 259.52
+  },
+  {
+    "word": "half",
+    "start": 259.52,
+    "end": 259.72
+  },
+  {
+    "word": "and",
+    "start": 259.72,
+    "end": 259.86
+  },
+  {
+    "word": "pressing",
+    "start": 259.86,
+    "end": 260.06
+  },
+  {
+    "word": "it",
+    "start": 260.06,
+    "end": 260.28
+  },
+  {
+    "word": "directly",
+    "start": 260.28,
+    "end": 260.56
+  },
+  {
+    "word": "onto",
+    "start": 260.56,
+    "end": 260.92
+  },
+  {
+    "word": "your",
+    "start": 260.92,
+    "end": 261.12
+  },
+  {
+    "word": "aching",
+    "start": 261.12,
+    "end": 261.4
+  },
+  {
+    "word": "gum.",
+    "start": 261.4,
+    "end": 261.7
+  },
+  {
+    "word": "And",
+    "start": 262.88,
+    "end": 263.32
+  },
+  {
+    "word": "if",
+    "start": 263.32,
+    "end": 263.4
+  },
+  {
+    "word": "you",
+    "start": 263.4,
+    "end": 263.5
+  },
+  {
+    "word": "wanted",
+    "start": 263.5,
+    "end": 263.66
+  },
+  {
+    "word": "to",
+    "start": 263.66,
+    "end": 263.8
+  },
+  {
+    "word": "prevent",
+    "start": 263.8,
+    "end": 264.04
+  },
+  {
+    "word": "cabbies",
+    "start": 264.04,
+    "end": 264.46
+  },
+  {
+    "word": "altogether,",
+    "start": 264.46,
+    "end": 264.62
+  },
+  {
+    "word": "you",
+    "start": 265.52,
+    "end": 265.66
+  },
+  {
+    "word": "had",
+    "start": 265.66,
+    "end": 265.78
+  },
+  {
+    "word": "to",
+    "start": 265.78,
+    "end": 265.9
+  },
+  {
+    "word": "rinse",
+    "start": 265.9,
+    "end": 266.04
+  },
+  {
+    "word": "your",
+    "start": 266.04,
+    "end": 266.26
+  },
+  {
+    "word": "mouth",
+    "start": 266.26,
+    "end": 266.52
+  },
+  {
+    "word": "with",
+    "start": 266.52,
+    "end": 266.7
+  },
+  {
+    "word": "goat",
+    "start": 266.7,
+    "end": 266.94
+  },
+  {
+    "word": "urine",
+    "start": 266.94,
+    "end": 267.18
+  },
+  {
+    "word": "once",
+    "start": 267.18,
+    "end": 267.48
+  },
+  {
+    "word": "a",
+    "start": 267.48,
+    "end": 267.64
+  },
+  {
+    "word": "month.",
+    "start": 267.64,
+    "end": 267.84
+  },
+  {
+    "word": "Honestly,",
+    "start": 268.38,
+    "end": 268.74
+  },
+  {
+    "word": "if",
+    "start": 269.08,
+    "end": 269.2
+  },
+  {
+    "word": "those",
+    "start": 269.2,
+    "end": 269.36
+  },
+  {
+    "word": "were",
+    "start": 269.36,
+    "end": 269.48
+  },
+  {
+    "word": "my",
+    "start": 269.48,
+    "end": 269.62
+  },
+  {
+    "word": "dental",
+    "start": 269.62,
+    "end": 269.82
+  },
+  {
+    "word": "hygiene",
+    "start": 269.82,
+    "end": 270.14
+  },
+  {
+    "word": "options,",
+    "start": 270.14,
+    "end": 270.54
+  },
+  {
+    "word": "I",
+    "start": 270.92,
+    "end": 271.0
+  },
+  {
+    "word": "would",
+    "start": 271.0,
+    "end": 271.1
+  },
+  {
+    "word": "just",
+    "start": 271.1,
+    "end": 271.24
+  },
+  {
+    "word": "let",
+    "start": 271.24,
+    "end": 271.38
+  },
+  {
+    "word": "all",
+    "start": 271.38,
+    "end": 271.54
+  },
+  {
+    "word": "my",
+    "start": 271.54,
+    "end": 271.66
+  },
+  {
+    "word": "teeth",
+    "start": 271.66,
+    "end": 271.9
+  },
+  {
+    "word": "fall",
+    "start": 271.9,
+    "end": 272.14
+  },
+  {
+    "word": "out",
+    "start": 272.14,
+    "end": 272.32
+  },
+  {
+    "word": "and",
+    "start": 272.32,
+    "end": 272.38
+  },
+  {
+    "word": "live",
+    "start": 272.38,
+    "end": 272.54
+  },
+  {
+    "word": "on",
+    "start": 272.54,
+    "end": 272.68
+  },
+  {
+    "word": "soup.",
+    "start": 272.68,
+    "end": 272.9
+  },
+  {
+    "word": "Number",
+    "start": 273.6,
+    "end": 273.82
+  },
+  {
+    "word": "10.",
+    "start": 273.82,
+    "end": 274.14
+  },
+  {
+    "word": "Snail",
+    "start": 274.74,
+    "end": 274.88
+  },
+  {
+    "word": "slime",
+    "start": 274.88,
+    "end": 275.26
+  },
+  {
+    "word": "syrup.",
+    "start": 275.26,
+    "end": 275.62
+  },
+  {
+    "word": "Got",
+    "start": 276.18,
+    "end": 276.74
+  },
+  {
+    "word": "a",
+    "start": 276.74,
+    "end": 276.82
+  },
+  {
+    "word": "nasty",
+    "start": 276.82,
+    "end": 277.14
+  },
+  {
+    "word": "winter",
+    "start": 277.14,
+    "end": 277.36
+  },
+  {
+    "word": "call",
+    "start": 277.36,
+    "end": 277.66
+  },
+  {
+    "word": "for",
+    "start": 277.66,
+    "end": 277.82
+  },
+  {
+    "word": "tuberculosis?",
+    "start": 277.82,
+    "end": 278.18
+  },
+  {
+    "word": "Medieval",
+    "start": 279.36,
+    "end": 279.58
+  },
+  {
+    "word": "monks",
+    "start": 279.58,
+    "end": 279.86
+  },
+  {
+    "word": "boiled",
+    "start": 279.86,
+    "end": 280.16
+  },
+  {
+    "word": "live",
+    "start": 280.16,
+    "end": 280.56
+  },
+  {
+    "word": "garden",
+    "start": 280.56,
+    "end": 280.88
+  },
+  {
+    "word": "snails",
+    "start": 280.88,
+    "end": 281.32
+  },
+  {
+    "word": "and",
+    "start": 281.32,
+    "end": 281.48
+  },
+  {
+    "word": "milk",
+    "start": 281.48,
+    "end": 281.66
+  },
+  {
+    "word": "and",
+    "start": 281.66,
+    "end": 281.82
+  },
+  {
+    "word": "sugar",
+    "start": 281.82,
+    "end": 282.02
+  },
+  {
+    "word": "until",
+    "start": 282.02,
+    "end": 282.34
+  },
+  {
+    "word": "they",
+    "start": 282.34,
+    "end": 282.48
+  },
+  {
+    "word": "dissolved",
+    "start": 282.48,
+    "end": 282.68
+  },
+  {
+    "word": "into",
+    "start": 282.68,
+    "end": 283.06
+  },
+  {
+    "word": "a",
+    "start": 283.06,
+    "end": 283.2
+  },
+  {
+    "word": "thick",
+    "start": 283.2,
+    "end": 283.4
+  },
+  {
+    "word": "foamy",
+    "start": 283.4,
+    "end": 283.88
+  },
+  {
+    "word": "goo.",
+    "start": 283.88,
+    "end": 284.56
+  },
+  {
+    "word": "They",
+    "start": 285.12,
+    "end": 285.26
+  },
+  {
+    "word": "believed",
+    "start": 285.26,
+    "end": 285.52
+  },
+  {
+    "word": "the",
+    "start": 285.52,
+    "end": 285.72
+  },
+  {
+    "word": "slimy",
+    "start": 285.72,
+    "end": 286.16
+  },
+  {
+    "word": "trail",
+    "start": 286.16,
+    "end": 286.36
+  },
+  {
+    "word": "of",
+    "start": 286.36,
+    "end": 286.58
+  },
+  {
+    "word": "a",
+    "start": 286.58,
+    "end": 286.64
+  },
+  {
+    "word": "snail",
+    "start": 286.64,
+    "end": 286.88
+  },
+  {
+    "word": "would",
+    "start": 286.88,
+    "end": 287.18
+  },
+  {
+    "word": "coat",
+    "start": 287.18,
+    "end": 287.36
+  },
+  {
+    "word": "your",
+    "start": 287.36,
+    "end": 287.56
+  },
+  {
+    "word": "irritated",
+    "start": 287.56,
+    "end": 287.92
+  },
+  {
+    "word": "throat",
+    "start": 287.92,
+    "end": 288.34
+  },
+  {
+    "word": "just",
+    "start": 288.34,
+    "end": 288.76
+  },
+  {
+    "word": "like",
+    "start": 288.76,
+    "end": 288.94
+  },
+  {
+    "word": "a",
+    "start": 288.94,
+    "end": 289.06
+  },
+  {
+    "word": "coat's",
+    "start": 289.06,
+    "end": 289.32
+  },
+  {
+    "word": "a",
+    "start": 289.32,
+    "end": 289.38
+  },
+  {
+    "word": "wet",
+    "start": 289.38,
+    "end": 289.54
+  },
+  {
+    "word": "cabbage",
+    "start": 289.54,
+    "end": 289.8
+  },
+  {
+    "word": "leaf.",
+    "start": 289.8,
+    "end": 290.14
+  },
+  {
+    "word": "And",
+    "start": 291.26,
+    "end": 291.5
+  },
+  {
+    "word": "plot",
+    "start": 291.5,
+    "end": 291.68
+  },
+  {
+    "word": "twist.",
+    "start": 291.68,
+    "end": 291.94
+  },
+  {
+    "word": "Snail",
+    "start": 292.72,
+    "end": 292.88
+  },
+  {
+    "word": "mucin",
+    "start": 292.88,
+    "end": 293.34
+  },
+  {
+    "word": "is",
+    "start": 293.34,
+    "end": 293.62
+  },
+  {
+    "word": "now",
+    "start": 293.62,
+    "end": 293.82
+  },
+  {
+    "word": "a",
+    "start": 293.82,
+    "end": 293.98
+  },
+  {
+    "word": "multi",
+    "start": 293.98,
+    "end": 294.2
+  },
+  {
+    "word": "-billion",
+    "start": 294.2,
+    "end": 294.66
+  },
+  {
+    "word": "dollar",
+    "start": 294.66,
+    "end": 295.14
+  },
+  {
+    "word": "ingredient",
+    "start": 295.14,
+    "end": 295.36
+  },
+  {
+    "word": "in",
+    "start": 295.36,
+    "end": 295.96
+  },
+  {
+    "word": "luxury",
+    "start": 295.96,
+    "end": 296.2
+  },
+  {
+    "word": "skincare.",
+    "start": 296.2,
+    "end": 297.06
+  },
+  {
+    "word": "Medieval",
+    "start": 297.64,
+    "end": 297.88
+  },
+  {
+    "word": "peasants",
+    "start": 297.88,
+    "end": 298.24
+  },
+  {
+    "word": "were",
+    "start": 298.24,
+    "end": 298.56
+  },
+  {
+    "word": "basically",
+    "start": 298.56,
+    "end": 298.86
+  },
+  {
+    "word": "drinking",
+    "start": 298.86,
+    "end": 299.22
+  },
+  {
+    "word": "high",
+    "start": 299.22,
+    "end": 299.58
+  },
+  {
+    "word": "-end",
+    "start": 299.58,
+    "end": 299.78
+  },
+  {
+    "word": "face",
+    "start": 299.78,
+    "end": 300.0
+  },
+  {
+    "word": "serum.",
+    "start": 300.0,
+    "end": 300.36
+  },
+  {
+    "word": "Number",
+    "start": 301.02,
+    "end": 301.16
+  },
+  {
+    "word": "11.",
+    "start": 301.16,
+    "end": 301.46
+  },
+  {
+    "word": "Cauterization",
+    "start": 301.94,
+    "end": 302.34
+  },
+  {
+    "word": "with",
+    "start": 302.34,
+    "end": 302.68
+  },
+  {
+    "word": "fire.",
+    "start": 302.68,
+    "end": 302.88
+  },
+  {
+    "word": "Before",
+    "start": 303.64,
+    "end": 303.9
+  },
+  {
+    "word": "stitches",
+    "start": 303.9,
+    "end": 304.22
+  },
+  {
+    "word": "and",
+    "start": 304.22,
+    "end": 304.48
+  },
+  {
+    "word": "antibiotics",
+    "start": 304.48,
+    "end": 304.74
+  },
+  {
+    "word": "were",
+    "start": 304.74,
+    "end": 305.24
+  },
+  {
+    "word": "standard,",
+    "start": 305.24,
+    "end": 305.5
+  },
+  {
+    "word": "stopping",
+    "start": 305.94,
+    "end": 306.24
+  },
+  {
+    "word": "massive",
+    "start": 306.24,
+    "end": 306.5
+  },
+  {
+    "word": "bleeding",
+    "start": 306.5,
+    "end": 306.9
+  },
+  {
+    "word": "on",
+    "start": 306.9,
+    "end": 307.12
+  },
+  {
+    "word": "a",
+    "start": 307.12,
+    "end": 307.2
+  },
+  {
+    "word": "battlefield",
+    "start": 307.2,
+    "end": 307.48
+  },
+  {
+    "word": "meant",
+    "start": 307.48,
+    "end": 307.82
+  },
+  {
+    "word": "heating",
+    "start": 307.82,
+    "end": 308.06
+  },
+  {
+    "word": "a",
+    "start": 308.06,
+    "end": 308.24
+  },
+  {
+    "word": "flat",
+    "start": 308.24,
+    "end": 308.42
+  },
+  {
+    "word": "-iron",
+    "start": 308.42,
+    "end": 308.72
+  },
+  {
+    "word": "poker",
+    "start": 308.72,
+    "end": 308.94
+  },
+  {
+    "word": "and",
+    "start": 308.94,
+    "end": 309.2
+  },
+  {
+    "word": "a",
+    "start": 309.2,
+    "end": 309.28
+  },
+  {
+    "word": "campfire",
+    "start": 309.28,
+    "end": 309.74
+  },
+  {
+    "word": "until",
+    "start": 309.74,
+    "end": 310.0
+  },
+  {
+    "word": "it",
+    "start": 310.0,
+    "end": 310.14
+  },
+  {
+    "word": "glowed",
+    "start": 310.14,
+    "end": 310.42
+  },
+  {
+    "word": "bright",
+    "start": 310.42,
+    "end": 310.68
+  },
+  {
+    "word": "orange.",
+    "start": 310.68,
+    "end": 311.0
+  },
+  {
+    "word": "Then",
+    "start": 312.42,
+    "end": 312.7
+  },
+  {
+    "word": "the",
+    "start": 312.7,
+    "end": 312.82
+  },
+  {
+    "word": "surgeon",
+    "start": 312.82,
+    "end": 313.04
+  },
+  {
+    "word": "jammed",
+    "start": 313.04,
+    "end": 313.36
+  },
+  {
+    "word": "it",
+    "start": 313.36,
+    "end": 313.56
+  },
+  {
+    "word": "straight",
+    "start": 313.56,
+    "end": 313.78
+  },
+  {
+    "word": "onto",
+    "start": 313.78,
+    "end": 314.02
+  },
+  {
+    "word": "your",
+    "start": 314.02,
+    "end": 314.22
+  },
+  {
+    "word": "open",
+    "start": 314.22,
+    "end": 314.54
+  },
+  {
+    "word": "wound,",
+    "start": 314.54,
+    "end": 314.78
+  },
+  {
+    "word": "searing",
+    "start": 315.12,
+    "end": 315.52
+  },
+  {
+    "word": "your",
+    "start": 315.52,
+    "end": 315.68
+  },
+  {
+    "word": "flesh,",
+    "start": 315.68,
+    "end": 315.9
+  },
+  {
+    "word": "shut",
+    "start": 316.52,
+    "end": 316.76
+  },
+  {
+    "word": "like",
+    "start": 316.76,
+    "end": 316.98
+  },
+  {
+    "word": "a",
+    "start": 316.98,
+    "end": 317.06
+  },
+  {
+    "word": "ribeye",
+    "start": 317.06,
+    "end": 317.46
+  },
+  {
+    "word": "steak.",
+    "start": 317.46,
+    "end": 317.74
+  },
+  {
+    "word": "If",
+    "start": 318.52,
+    "end": 318.62
+  },
+  {
+    "word": "you",
+    "start": 318.62,
+    "end": 318.78
+  },
+  {
+    "word": "didn't",
+    "start": 318.78,
+    "end": 319.06
+  },
+  {
+    "word": "die",
+    "start": 319.06,
+    "end": 319.3
+  },
+  {
+    "word": "from",
+    "start": 319.3,
+    "end": 319.52
+  },
+  {
+    "word": "the",
+    "start": 319.52,
+    "end": 319.64
+  },
+  {
+    "word": "sheer",
+    "start": 319.64,
+    "end": 319.82
+  },
+  {
+    "word": "shock",
+    "start": 319.82,
+    "end": 320.22
+  },
+  {
+    "word": "of",
+    "start": 320.22,
+    "end": 320.36
+  },
+  {
+    "word": "the",
+    "start": 320.36,
+    "end": 320.44
+  },
+  {
+    "word": "pain,",
+    "start": 320.44,
+    "end": 320.66
+  },
+  {
+    "word": "the",
+    "start": 321.06,
+    "end": 321.12
+  },
+  {
+    "word": "third",
+    "start": 321.12,
+    "end": 321.32
+  },
+  {
+    "word": "-degree",
+    "start": 321.32,
+    "end": 321.62
+  },
+  {
+    "word": "burn",
+    "start": 321.62,
+    "end": 321.88
+  },
+  {
+    "word": "usually",
+    "start": 321.88,
+    "end": 322.14
+  },
+  {
+    "word": "got",
+    "start": 322.14,
+    "end": 322.36
+  },
+  {
+    "word": "infected",
+    "start": 322.36,
+    "end": 322.7
+  },
+  {
+    "word": "three",
+    "start": 322.7,
+    "end": 322.98
+  },
+  {
+    "word": "days",
+    "start": 322.98,
+    "end": 323.18
+  },
+  {
+    "word": "later",
+    "start": 323.18,
+    "end": 323.34
+  },
+  {
+    "word": "anyway.",
+    "start": 323.34,
+    "end": 323.6
+  },
+  {
+    "word": "Number",
+    "start": 324.42,
+    "end": 324.64
+  },
+  {
+    "word": "12.",
+    "start": 324.64,
+    "end": 325.04
+  },
+  {
+    "word": "The",
+    "start": 325.58,
+    "end": 325.58
+  },
+  {
+    "word": "Vicory",
+    "start": 325.58,
+    "end": 325.98
+  },
+  {
+    "word": "Method.",
+    "start": 325.98,
+    "end": 326.3
+  },
+  {
+    "word": "During",
+    "start": 327.02,
+    "end": 327.2
+  },
+  {
+    "word": "the",
+    "start": 327.2,
+    "end": 327.32
+  },
+  {
+    "word": "Black",
+    "start": 327.32,
+    "end": 327.48
+  },
+  {
+    "word": "Death,",
+    "start": 327.48,
+    "end": 327.72
+  },
+  {
+    "word": "doctors",
+    "start": 328.04,
+    "end": 328.3
+  },
+  {
+    "word": "were",
+    "start": 328.3,
+    "end": 328.54
+  },
+  {
+    "word": "desperate",
+    "start": 328.54,
+    "end": 328.78
+  },
+  {
+    "word": "for",
+    "start": 328.78,
+    "end": 329.08
+  },
+  {
+    "word": "anything",
+    "start": 329.08,
+    "end": 329.34
+  },
+  {
+    "word": "that",
+    "start": 329.34,
+    "end": 329.68
+  },
+  {
+    "word": "could",
+    "start": 329.68,
+    "end": 329.82
+  },
+  {
+    "word": "pull",
+    "start": 329.82,
+    "end": 329.96
+  },
+  {
+    "word": "the",
+    "start": 329.96,
+    "end": 330.08
+  },
+  {
+    "word": "poison",
+    "start": 330.08,
+    "end": 330.38
+  },
+  {
+    "word": "out",
+    "start": 330.38,
+    "end": 330.54
+  },
+  {
+    "word": "of",
+    "start": 330.54,
+    "end": 330.94
+  },
+  {
+    "word": "swollen",
+    "start": 330.94,
+    "end": 330.94
+  },
+  {
+    "word": "plague",
+    "start": 330.94,
+    "end": 331.2
+  },
+  {
+    "word": "buboes.",
+    "start": 331.2,
+    "end": 331.84
+  },
+  {
+    "word": "Enter",
+    "start": 331.84,
+    "end": 332.72
+  },
+  {
+    "word": "Thomas",
+    "start": 332.72,
+    "end": 333.08
+  },
+  {
+    "word": "Vaikari,",
+    "start": 333.08,
+    "end": 333.52
+  },
+  {
+    "word": "who",
+    "start": 333.82,
+    "end": 333.9
+  },
+  {
+    "word": "invented",
+    "start": 333.9,
+    "end": 334.14
+  },
+  {
+    "word": "a",
+    "start": 334.14,
+    "end": 334.38
+  },
+  {
+    "word": "truly",
+    "start": 334.38,
+    "end": 334.62
+  },
+  {
+    "word": "clucking",
+    "start": 334.62,
+    "end": 335.06
+  },
+  {
+    "word": "masterpiece.",
+    "start": 335.06,
+    "end": 335.32
+  },
+  {
+    "word": "You",
+    "start": 336.94,
+    "end": 337.16
+  },
+  {
+    "word": "had",
+    "start": 337.16,
+    "end": 337.32
+  },
+  {
+    "word": "to",
+    "start": 337.32,
+    "end": 337.44
+  },
+  {
+    "word": "pluck",
+    "start": 337.44,
+    "end": 337.68
+  },
+  {
+    "word": "all",
+    "start": 337.68,
+    "end": 337.82
+  },
+  {
+    "word": "the",
+    "start": 337.82,
+    "end": 337.92
+  },
+  {
+    "word": "feathers",
+    "start": 337.92,
+    "end": 338.16
+  },
+  {
+    "word": "off",
+    "start": 338.16,
+    "end": 338.34
+  },
+  {
+    "word": "a",
+    "start": 338.34,
+    "end": 338.44
+  },
+  {
+    "word": "live",
+    "start": 338.44,
+    "end": 338.6
+  },
+  {
+    "word": "chicken's",
+    "start": 338.6,
+    "end": 339.06
+  },
+  {
+    "word": "butt",
+    "start": 339.06,
+    "end": 339.22
+  },
+  {
+    "word": "and",
+    "start": 339.22,
+    "end": 339.32
+  },
+  {
+    "word": "strap",
+    "start": 339.32,
+    "end": 339.54
+  },
+  {
+    "word": "it",
+    "start": 339.54,
+    "end": 339.68
+  },
+  {
+    "word": "tightly",
+    "start": 339.68,
+    "end": 339.9
+  },
+  {
+    "word": "under",
+    "start": 339.9,
+    "end": 340.18
+  },
+  {
+    "word": "your",
+    "start": 340.18,
+    "end": 340.32
+  },
+  {
+    "word": "swollen",
+    "start": 340.32,
+    "end": 340.58
+  },
+  {
+    "word": "lymph",
+    "start": 340.58,
+    "end": 340.86
+  },
+  {
+    "word": "nodes.",
+    "start": 340.86,
+    "end": 341.34
+  },
+  {
+    "word": "When",
+    "start": 341.98,
+    "end": 342.18
+  },
+  {
+    "word": "the",
+    "start": 342.18,
+    "end": 342.28
+  },
+  {
+    "word": "poor",
+    "start": 342.28,
+    "end": 342.42
+  },
+  {
+    "word": "chicken",
+    "start": 342.42,
+    "end": 342.7
+  },
+  {
+    "word": "gasped",
+    "start": 342.7,
+    "end": 343.02
+  },
+  {
+    "word": "and",
+    "start": 343.02,
+    "end": 343.38
+  },
+  {
+    "word": "died",
+    "start": 343.38,
+    "end": 343.68
+  },
+  {
+    "word": "from",
+    "start": 343.68,
+    "end": 343.9
+  },
+  {
+    "word": "the",
+    "start": 343.9,
+    "end": 344.02
+  },
+  {
+    "word": "fever,",
+    "start": 344.02,
+    "end": 344.2
+  },
+  {
+    "word": "you",
+    "start": 344.56,
+    "end": 344.62
+  },
+  {
+    "word": "simply",
+    "start": 344.62,
+    "end": 344.88
+  },
+  {
+    "word": "untied",
+    "start": 344.88,
+    "end": 345.34
+  },
+  {
+    "word": "it",
+    "start": 345.34,
+    "end": 345.48
+  },
+  {
+    "word": "and",
+    "start": 345.48,
+    "end": 345.54
+  },
+  {
+    "word": "strapped",
+    "start": 345.54,
+    "end": 345.78
+  },
+  {
+    "word": "on",
+    "start": 345.78,
+    "end": 346.02
+  },
+  {
+    "word": "a",
+    "start": 346.02,
+    "end": 346.12
+  },
+  {
+    "word": "fresh",
+    "start": 346.12,
+    "end": 346.32
+  },
+  {
+    "word": "chicken",
+    "start": 346.32,
+    "end": 346.72
+  },
+  {
+    "word": "until",
+    "start": 346.72,
+    "end": 346.94
+  },
+  {
+    "word": "either",
+    "start": 346.94,
+    "end": 347.24
+  },
+  {
+    "word": "you",
+    "start": 347.24,
+    "end": 347.48
+  },
+  {
+    "word": "or",
+    "start": 347.48,
+    "end": 347.86
+  },
+  {
+    "word": "the",
+    "start": 347.86,
+    "end": 347.94
+  },
+  {
+    "word": "local",
+    "start": 347.94,
+    "end": 348.16
+  },
+  {
+    "word": "poultry",
+    "start": 348.16,
+    "end": 348.38
+  },
+  {
+    "word": "population",
+    "start": 348.38,
+    "end": 349.02
+  },
+  {
+    "word": "went",
+    "start": 349.02,
+    "end": 349.28
+  },
+  {
+    "word": "extinct.",
+    "start": 349.28,
+    "end": 349.62
+  },
+  {
+    "word": "Number",
+    "start": 350.38,
+    "end": 350.46
+  },
+  {
+    "word": "13.",
+    "start": 350.46,
+    "end": 350.84
+  },
+  {
+    "word": "Cannibal.",
+    "start": 351.28,
+    "end": 351.42
+  },
+  {
+    "word": "Mummy",
+    "start": 351.92,
+    "end": 352.02
+  },
+  {
+    "word": "powder.",
+    "start": 352.02,
+    "end": 352.3
+  },
+  {
+    "word": "By",
+    "start": 352.94,
+    "end": 352.96
+  },
+  {
+    "word": "the",
+    "start": 352.96,
+    "end": 353.08
+  },
+  {
+    "word": "late",
+    "start": 353.08,
+    "end": 353.18
+  },
+  {
+    "word": "Middle",
+    "start": 353.18,
+    "end": 353.36
+  },
+  {
+    "word": "Ages,",
+    "start": 353.36,
+    "end": 353.68
+  },
+  {
+    "word": "European",
+    "start": 354.14,
+    "end": 354.3
+  },
+  {
+    "word": "apothecaries",
+    "start": 354.3,
+    "end": 355.1
+  },
+  {
+    "word": "were",
+    "start": 355.1,
+    "end": 355.26
+  },
+  {
+    "word": "grinding",
+    "start": 355.26,
+    "end": 355.56
+  },
+  {
+    "word": "up",
+    "start": 355.56,
+    "end": 355.86
+  },
+  {
+    "word": "stolen",
+    "start": 355.86,
+    "end": 356.14
+  },
+  {
+    "word": "ancient",
+    "start": 356.14,
+    "end": 356.6
+  },
+  {
+    "word": "Egyptian",
+    "start": 356.6,
+    "end": 357.14
+  },
+  {
+    "word": "mummies",
+    "start": 357.14,
+    "end": 357.58
+  },
+  {
+    "word": "into",
+    "start": 357.58,
+    "end": 357.76
+  },
+  {
+    "word": "fine",
+    "start": 357.76,
+    "end": 358.12
+  },
+  {
+    "word": "brown",
+    "start": 358.12,
+    "end": 358.44
+  },
+  {
+    "word": "dust",
+    "start": 358.44,
+    "end": 358.74
+  },
+  {
+    "word": "called",
+    "start": 358.74,
+    "end": 359.1
+  },
+  {
+    "word": "Mubiah!",
+    "start": 359.1,
+    "end": 359.88
+  },
+  {
+    "word": "Kings,",
+    "start": 359.88,
+    "end": 360.78
+  },
+  {
+    "word": "nobles,",
+    "start": 361.2,
+    "end": 361.4
+  },
+  {
+    "word": "and",
+    "start": 361.78,
+    "end": 361.86
+  },
+  {
+    "word": "everyday",
+    "start": 361.86,
+    "end": 362.06
+  },
+  {
+    "word": "citizens",
+    "start": 362.06,
+    "end": 362.52
+  },
+  {
+    "word": "stirred",
+    "start": 362.52,
+    "end": 363.0
+  },
+  {
+    "word": "corpse",
+    "start": 363.0,
+    "end": 363.36
+  },
+  {
+    "word": "powder",
+    "start": 363.36,
+    "end": 363.76
+  },
+  {
+    "word": "into",
+    "start": 363.76,
+    "end": 364.02
+  },
+  {
+    "word": "their",
+    "start": 364.02,
+    "end": 364.26
+  },
+  {
+    "word": "wine",
+    "start": 364.26,
+    "end": 364.5
+  },
+  {
+    "word": "to",
+    "start": 364.5,
+    "end": 364.72
+  },
+  {
+    "word": "cure",
+    "start": 364.72,
+    "end": 364.88
+  },
+  {
+    "word": "bruises,",
+    "start": 364.88,
+    "end": 365.34
+  },
+  {
+    "word": "stomach",
+    "start": 365.74,
+    "end": 366.08
+  },
+  {
+    "word": "ulcers,",
+    "start": 366.08,
+    "end": 366.5
+  },
+  {
+    "word": "and",
+    "start": 366.78,
+    "end": 366.84
+  },
+  {
+    "word": "internal",
+    "start": 366.84,
+    "end": 367.1
+  },
+  {
+    "word": "bleeding.",
+    "start": 367.1,
+    "end": 367.48
+  },
+  {
+    "word": "That's",
+    "start": 368.98,
+    "end": 369.32
+  },
+  {
+    "word": "right,",
+    "start": 369.32,
+    "end": 369.5
+  },
+  {
+    "word": "European",
+    "start": 370.08,
+    "end": 370.3
+  },
+  {
+    "word": "spent",
+    "start": 370.3,
+    "end": 370.74
+  },
+  {
+    "word": "centuries",
+    "start": 370.74,
+    "end": 371.16
+  },
+  {
+    "word": "calling",
+    "start": 371.16,
+    "end": 371.48
+  },
+  {
+    "word": "other",
+    "start": 371.48,
+    "end": 371.76
+  },
+  {
+    "word": "cultures,",
+    "start": 371.76,
+    "end": 372.1
+  },
+  {
+    "word": "savages",
+    "start": 372.56,
+    "end": 373.02
+  },
+  {
+    "word": "while",
+    "start": 373.02,
+    "end": 373.24
+  },
+  {
+    "word": "casually",
+    "start": 373.24,
+    "end": 373.56
+  },
+  {
+    "word": "snacking",
+    "start": 373.56,
+    "end": 374.04
+  },
+  {
+    "word": "on",
+    "start": 374.04,
+    "end": 374.2
+  },
+  {
+    "word": "3",
+    "start": 374.2,
+    "end": 374.42
+  },
+  {
+    "word": ",000",
+    "start": 374.42,
+    "end": 374.88
+  },
+  {
+    "word": "-year",
+    "start": 374.88,
+    "end": 375.04
+  },
+  {
+    "word": "-old",
+    "start": 375.04,
+    "end": 375.16
+  },
+  {
+    "word": "pharaohs!",
+    "start": 375.16,
+    "end": 375.82
+  },
+  {
+    "word": "Number",
+    "start": 376.24,
+    "end": 376.56
+  },
+  {
+    "word": "14.",
+    "start": 376.56,
+    "end": 377.02
+  },
+  {
+    "word": "Medical",
+    "start": 377.8,
+    "end": 377.96
+  },
+  {
+    "word": "Astrology.",
+    "start": 377.96,
+    "end": 378.56
+  },
+  {
+    "word": "Imagine",
+    "start": 379.56,
+    "end": 379.7
+  },
+  {
+    "word": "bleeding",
+    "start": 379.7,
+    "end": 380.02
+  },
+  {
+    "word": "out",
+    "start": 380.02,
+    "end": 380.28
+  },
+  {
+    "word": "from",
+    "start": 380.28,
+    "end": 380.42
+  },
+  {
+    "word": "a",
+    "start": 380.42,
+    "end": 380.5
+  },
+  {
+    "word": "broken",
+    "start": 380.5,
+    "end": 380.68
+  },
+  {
+    "word": "leg,",
+    "start": 380.68,
+    "end": 381.04
+  },
+  {
+    "word": "and",
+    "start": 381.44,
+    "end": 381.48
+  },
+  {
+    "word": "your",
+    "start": 381.48,
+    "end": 381.58
+  },
+  {
+    "word": "doctor",
+    "start": 381.58,
+    "end": 381.76
+  },
+  {
+    "word": "refuses",
+    "start": 381.76,
+    "end": 382.08
+  },
+  {
+    "word": "to",
+    "start": 382.08,
+    "end": 382.38
+  },
+  {
+    "word": "touch",
+    "start": 382.38,
+    "end": 382.54
+  },
+  {
+    "word": "you",
+    "start": 382.54,
+    "end": 382.68
+  },
+  {
+    "word": "because",
+    "start": 382.68,
+    "end": 382.88
+  },
+  {
+    "word": "Mars",
+    "start": 382.88,
+    "end": 383.12
+  },
+  {
+    "word": "is",
+    "start": 383.12,
+    "end": 383.36
+  },
+  {
+    "word": "currently",
+    "start": 383.36,
+    "end": 383.62
+  },
+  {
+    "word": "in",
+    "start": 383.62,
+    "end": 383.86
+  },
+  {
+    "word": "retrograde.",
+    "start": 383.86,
+    "end": 384.4
+  },
+  {
+    "word": "Every",
+    "start": 384.98,
+    "end": 385.42
+  },
+  {
+    "word": "single",
+    "start": 385.42,
+    "end": 385.72
+  },
+  {
+    "word": "medieval",
+    "start": 385.72,
+    "end": 385.96
+  },
+  {
+    "word": "physician",
+    "start": 385.96,
+    "end": 386.3
+  },
+  {
+    "word": "was",
+    "start": 386.3,
+    "end": 386.58
+  },
+  {
+    "word": "required",
+    "start": 386.58,
+    "end": 386.78
+  },
+  {
+    "word": "by",
+    "start": 386.78,
+    "end": 387.1
+  },
+  {
+    "word": "law",
+    "start": 387.1,
+    "end": 387.3
+  },
+  {
+    "word": "to",
+    "start": 387.3,
+    "end": 387.66
+  },
+  {
+    "word": "cast",
+    "start": 387.66,
+    "end": 387.82
+  },
+  {
+    "word": "your",
+    "start": 387.82,
+    "end": 388.1
+  },
+  {
+    "word": "astrological",
+    "start": 388.1,
+    "end": 388.76
+  },
+  {
+    "word": "birth",
+    "start": 388.76,
+    "end": 389.02
+  },
+  {
+    "word": "chart",
+    "start": 389.02,
+    "end": 389.26
+  },
+  {
+    "word": "before",
+    "start": 389.26,
+    "end": 389.56
+  },
+  {
+    "word": "prescribing",
+    "start": 389.56,
+    "end": 390.02
+  },
+  {
+    "word": "a",
+    "start": 390.02,
+    "end": 390.16
+  },
+  {
+    "word": "laxative",
+    "start": 390.16,
+    "end": 390.56
+  },
+  {
+    "word": "or",
+    "start": 390.56,
+    "end": 390.86
+  },
+  {
+    "word": "pulling",
+    "start": 390.86,
+    "end": 391.1
+  },
+  {
+    "word": "a",
+    "start": 391.1,
+    "end": 391.26
+  },
+  {
+    "word": "tooth.",
+    "start": 391.26,
+    "end": 391.46
+  },
+  {
+    "word": "If",
+    "start": 392.92,
+    "end": 393.02
+  },
+  {
+    "word": "the",
+    "start": 393.02,
+    "end": 393.16
+  },
+  {
+    "word": "moon",
+    "start": 393.16,
+    "end": 393.32
+  },
+  {
+    "word": "was",
+    "start": 393.32,
+    "end": 393.48
+  },
+  {
+    "word": "in",
+    "start": 393.48,
+    "end": 393.6
+  },
+  {
+    "word": "the",
+    "start": 393.6,
+    "end": 393.66
+  },
+  {
+    "word": "wrong",
+    "start": 393.66,
+    "end": 393.82
+  },
+  {
+    "word": "zodiac",
+    "start": 393.82,
+    "end": 394.2
+  },
+  {
+    "word": "sign,",
+    "start": 394.2,
+    "end": 394.56
+  },
+  {
+    "word": "operating",
+    "start": 395.12,
+    "end": 395.12
+  },
+  {
+    "word": "on",
+    "start": 395.12,
+    "end": 395.4
+  },
+  {
+    "word": "your",
+    "start": 395.4,
+    "end": 395.5
+  },
+  {
+    "word": "stomach",
+    "start": 395.5,
+    "end": 395.7
+  },
+  {
+    "word": "was",
+    "start": 395.7,
+    "end": 395.96
+  },
+  {
+    "word": "literally",
+    "start": 395.96,
+    "end": 396.24
+  },
+  {
+    "word": "illegal,",
+    "start": 396.24,
+    "end": 396.76
+  },
+  {
+    "word": "so",
+    "start": 397.26,
+    "end": 397.42
+  },
+  {
+    "word": "you",
+    "start": 397.42,
+    "end": 397.54
+  },
+  {
+    "word": "just",
+    "start": 397.54,
+    "end": 397.68
+  },
+  {
+    "word": "had",
+    "start": 397.68,
+    "end": 397.8
+  },
+  {
+    "word": "to",
+    "start": 397.8,
+    "end": 397.9
+  },
+  {
+    "word": "lie",
+    "start": 397.9,
+    "end": 398.1
+  },
+  {
+    "word": "there",
+    "start": 398.1,
+    "end": 398.32
+  },
+  {
+    "word": "and",
+    "start": 398.32,
+    "end": 398.46
+  },
+  {
+    "word": "hope",
+    "start": 398.46,
+    "end": 398.56
+  },
+  {
+    "word": "the",
+    "start": 398.56,
+    "end": 398.7
+  },
+  {
+    "word": "stars",
+    "start": 398.7,
+    "end": 398.88
+  },
+  {
+    "word": "hurried",
+    "start": 398.88,
+    "end": 399.24
+  },
+  {
+    "word": "up.",
+    "start": 399.24,
+    "end": 399.48
+  },
+  {
+    "word": "Number",
+    "start": 400.18,
+    "end": 400.34
+  },
+  {
+    "word": "15.",
+    "start": 400.34,
+    "end": 400.8
+  },
+  {
+    "word": "Plague",
+    "start": 401.38,
+    "end": 401.38
+  },
+  {
+    "word": "Mask.",
+    "start": 401.38,
+    "end": 401.66
+  },
+  {
+    "word": "Aromatherapy.",
+    "start": 402.08,
+    "end": 402.56
+  },
+  {
+    "word": "Everyone",
+    "start": 403.3,
+    "end": 403.78
+  },
+  {
+    "word": "knows",
+    "start": 403.78,
+    "end": 404.12
+  },
+  {
+    "word": "the",
+    "start": 404.12,
+    "end": 404.36
+  },
+  {
+    "word": "iconic",
+    "start": 404.36,
+    "end": 404.64
+  },
+  {
+    "word": "beak",
+    "start": 404.64,
+    "end": 405.04
+  },
+  {
+    "word": "mask",
+    "start": 405.04,
+    "end": 405.26
+  },
+  {
+    "word": "stuffed",
+    "start": 405.26,
+    "end": 405.6
+  },
+  {
+    "word": "with",
+    "start": 405.6,
+    "end": 405.82
+  },
+  {
+    "word": "dried",
+    "start": 405.82,
+    "end": 406.0
+  },
+  {
+    "word": "flowers",
+    "start": 406.0,
+    "end": 406.34
+  },
+  {
+    "word": "and",
+    "start": 406.34,
+    "end": 406.7
+  },
+  {
+    "word": "spices",
+    "start": 406.7,
+    "end": 406.98
+  },
+  {
+    "word": "to",
+    "start": 406.98,
+    "end": 407.24
+  },
+  {
+    "word": "blot",
+    "start": 407.24,
+    "end": 407.4
+  },
+  {
+    "word": "my",
+    "start": 407.4,
+    "end": 407.56
+  },
+  {
+    "word": "asthma.",
+    "start": 407.56,
+    "end": 407.86
+  },
+  {
+    "word": "The",
+    "start": 408.62,
+    "end": 408.7
+  },
+  {
+    "word": "toxic",
+    "start": 408.7,
+    "end": 409.02
+  },
+  {
+    "word": "bad",
+    "start": 409.02,
+    "end": 409.36
+  },
+  {
+    "word": "-air",
+    "start": 409.36,
+    "end": 409.52
+  },
+  {
+    "word": "doctors",
+    "start": 409.52,
+    "end": 409.94
+  },
+  {
+    "word": "thought",
+    "start": 409.94,
+    "end": 410.14
+  },
+  {
+    "word": "caused",
+    "start": 410.14,
+    "end": 410.4
+  },
+  {
+    "word": "the",
+    "start": 410.4,
+    "end": 410.58
+  },
+  {
+    "word": "plague!",
+    "start": 410.58,
+    "end": 410.8
+  },
+  {
+    "word": "What",
+    "start": 411.86,
+    "end": 412.34
+  },
+  {
+    "word": "history",
+    "start": 412.34,
+    "end": 412.58
+  },
+  {
+    "word": "books",
+    "start": 412.58,
+    "end": 412.92
+  },
+  {
+    "word": "leave",
+    "start": 412.92,
+    "end": 413.14
+  },
+  {
+    "word": "out",
+    "start": 413.14,
+    "end": 413.4
+  },
+  {
+    "word": "is",
+    "start": 413.4,
+    "end": 413.7
+  },
+  {
+    "word": "that",
+    "start": 413.7,
+    "end": 413.84
+  },
+  {
+    "word": "some",
+    "start": 413.84,
+    "end": 414.04
+  },
+  {
+    "word": "doctors",
+    "start": 414.04,
+    "end": 414.44
+  },
+  {
+    "word": "fought",
+    "start": 414.44,
+    "end": 414.66
+  },
+  {
+    "word": "bad",
+    "start": 414.66,
+    "end": 414.88
+  },
+  {
+    "word": "air",
+    "start": 414.88,
+    "end": 415.16
+  },
+  {
+    "word": "with",
+    "start": 415.16,
+    "end": 415.28
+  },
+  {
+    "word": "even",
+    "start": 415.28,
+    "end": 415.48
+  },
+  {
+    "word": "worse",
+    "start": 415.48,
+    "end": 415.68
+  },
+  {
+    "word": "air,",
+    "start": 415.68,
+    "end": 416.02
+  },
+  {
+    "word": "by",
+    "start": 416.02,
+    "end": 416.44
+  },
+  {
+    "word": "keeping",
+    "start": 416.44,
+    "end": 416.64
+  },
+  {
+    "word": "jars",
+    "start": 416.64,
+    "end": 416.96
+  },
+  {
+    "word": "of",
+    "start": 416.96,
+    "end": 417.22
+  },
+  {
+    "word": "their",
+    "start": 417.22,
+    "end": 417.34
+  },
+  {
+    "word": "own",
+    "start": 417.34,
+    "end": 417.48
+  },
+  {
+    "word": "farts",
+    "start": 417.48,
+    "end": 417.78
+  },
+  {
+    "word": "on",
+    "start": 417.78,
+    "end": 417.96
+  },
+  {
+    "word": "the",
+    "start": 417.96,
+    "end": 418.04
+  },
+  {
+    "word": "windowsill",
+    "start": 418.04,
+    "end": 418.48
+  },
+  {
+    "word": "and",
+    "start": 418.48,
+    "end": 418.86
+  },
+  {
+    "word": "sniffing",
+    "start": 418.86,
+    "end": 419.36
+  },
+  {
+    "word": "them",
+    "start": 419.36,
+    "end": 419.48
+  },
+  {
+    "word": "during",
+    "start": 419.48,
+    "end": 419.7
+  },
+  {
+    "word": "plague",
+    "start": 419.7,
+    "end": 419.94
+  },
+  {
+    "word": "outbreaks.",
+    "start": 419.94,
+    "end": 420.22
+  },
+  {
+    "word": "Honestly,",
+    "start": 421.3,
+    "end": 421.72
+  },
+  {
+    "word": "if",
+    "start": 422.0,
+    "end": 422.14
+  },
+  {
+    "word": "that",
+    "start": 422.14,
+    "end": 422.3
+  },
+  {
+    "word": "didn't",
+    "start": 422.3,
+    "end": 422.56
+  },
+  {
+    "word": "cure",
+    "start": 422.56,
+    "end": 422.68
+  },
+  {
+    "word": "the",
+    "start": 422.68,
+    "end": 422.82
+  },
+  {
+    "word": "plague,",
+    "start": 422.82,
+    "end": 423.02
+  },
+  {
+    "word": "it",
+    "start": 423.42,
+    "end": 423.46
+  },
+  {
+    "word": "at",
+    "start": 423.46,
+    "end": 423.56
+  },
+  {
+    "word": "least",
+    "start": 423.56,
+    "end": 423.66
+  },
+  {
+    "word": "guaranteed",
+    "start": 423.66,
+    "end": 423.92
+  },
+  {
+    "word": "nobody",
+    "start": 423.92,
+    "end": 424.42
+  },
+  {
+    "word": "ever",
+    "start": 424.42,
+    "end": 424.68
+  },
+  {
+    "word": "came",
+    "start": 424.68,
+    "end": 424.88
+  },
+  {
+    "word": "within",
+    "start": 424.88,
+    "end": 425.02
+  },
+  {
+    "word": "6",
+    "start": 425.02,
+    "end": 425.34
+  },
+  {
+    "word": "feet",
+    "start": 425.34,
+    "end": 425.6
+  },
+  {
+    "word": "of",
+    "start": 425.6,
+    "end": 425.72
+  },
+  {
+    "word": "you,",
+    "start": 425.72,
+    "end": 425.88
+  },
+  {
+    "word": "making",
+    "start": 426.18,
+    "end": 426.7
+  },
+  {
+    "word": "it",
+    "start": 426.7,
+    "end": 426.86
+  },
+  {
+    "word": "the",
+    "start": 426.86,
+    "end": 426.98
+  },
+  {
+    "word": "world's",
+    "start": 426.98,
+    "end": 427.3
+  },
+  {
+    "word": "first",
+    "start": 427.3,
+    "end": 427.5
+  },
+  {
+    "word": "successful",
+    "start": 427.5,
+    "end": 427.8
+  },
+  {
+    "word": "social",
+    "start": 427.8,
+    "end": 428.26
+  },
+  {
+    "word": "distancing.",
+    "start": 428.26,
+    "end": 428.9
+  },
+  {
+    "word": "So",
+    "start": 429.72,
+    "end": 429.84
+  },
+  {
+    "word": "the",
+    "start": 429.84,
+    "end": 429.92
+  },
+  {
+    "word": "next",
+    "start": 429.92,
+    "end": 430.04
+  },
+  {
+    "word": "time",
+    "start": 430.04,
+    "end": 430.24
+  },
+  {
+    "word": "you",
+    "start": 430.24,
+    "end": 430.38
+  },
+  {
+    "word": "complain",
+    "start": 430.38,
+    "end": 430.5
+  },
+  {
+    "word": "about",
+    "start": 430.5,
+    "end": 430.82
+  },
+  {
+    "word": "a",
+    "start": 430.82,
+    "end": 430.9
+  },
+  {
+    "word": "long",
+    "start": 430.9,
+    "end": 431.12
+  },
+  {
+    "word": "wait",
+    "start": 431.12,
+    "end": 431.36
+  },
+  {
+    "word": "at",
+    "start": 431.36,
+    "end": 431.46
+  },
+  {
+    "word": "the",
+    "start": 431.46,
+    "end": 431.52
+  },
+  {
+    "word": "pharmacy,",
+    "start": 431.52,
+    "end": 431.8
+  },
+  {
+    "word": "just",
+    "start": 432.34,
+    "end": 432.44
+  },
+  {
+    "word": "be",
+    "start": 432.44,
+    "end": 432.58
+  },
+  {
+    "word": "grateful",
+    "start": 432.58,
+    "end": 432.84
+  },
+  {
+    "word": "your",
+    "start": 432.84,
+    "end": 433.08
+  },
+  {
+    "word": "doctor",
+    "start": 433.08,
+    "end": 433.42
+  },
+  {
+    "word": "isn't",
+    "start": 433.42,
+    "end": 433.64
+  },
+  {
+    "word": "coming",
+    "start": 433.64,
+    "end": 433.8
+  },
+  {
+    "word": "at",
+    "start": 433.8,
+    "end": 434.02
+  },
+  {
+    "word": "you",
+    "start": 434.02,
+    "end": 434.16
+  },
+  {
+    "word": "with",
+    "start": 434.16,
+    "end": 434.26
+  },
+  {
+    "word": "a",
+    "start": 434.26,
+    "end": 434.32
+  },
+  {
+    "word": "hand",
+    "start": 434.32,
+    "end": 434.52
+  },
+  {
+    "word": "drill",
+    "start": 434.52,
+    "end": 434.74
+  },
+  {
+    "word": "and",
+    "start": 434.74,
+    "end": 434.88
+  },
+  {
+    "word": "a",
+    "start": 434.88,
+    "end": 434.98
+  },
+  {
+    "word": "shaved",
+    "start": 434.98,
+    "end": 435.14
+  },
+  {
+    "word": "chicken.",
+    "start": 435.14,
+    "end": 435.58
+  },
+  {
+    "word": "Hit",
+    "start": 436.26,
+    "end": 436.52
+  },
+  {
+    "word": "subscribe",
+    "start": 436.52,
+    "end": 436.74
+  },
+  {
+    "word": "if",
+    "start": 436.74,
+    "end": 437.06
+  },
+  {
+    "word": "you",
+    "start": 437.06,
+    "end": 437.18
+  },
+  {
+    "word": "survived",
+    "start": 437.18,
+    "end": 437.38
+  },
+  {
+    "word": "this",
+    "start": 437.38,
+    "end": 437.64
+  },
+  {
+    "word": "checkup,",
+    "start": 437.64,
+    "end": 438.04
+  },
+  {
+    "word": "and",
+    "start": 438.22,
+    "end": 438.34
+  },
+  {
+    "word": "tell",
+    "start": 438.34,
+    "end": 438.5
+  },
+  {
+    "word": "me",
+    "start": 438.5,
+    "end": 438.64
+  },
+  {
+    "word": "in",
+    "start": 438.64,
+    "end": 438.74
+  },
+  {
+    "word": "the",
+    "start": 438.74,
+    "end": 438.82
+  },
+  {
+    "word": "comments",
+    "start": 438.82,
+    "end": 439.06
+  },
+  {
+    "word": "which",
+    "start": 439.06,
+    "end": 439.34
+  },
+  {
+    "word": "medieval",
+    "start": 439.34,
+    "end": 439.66
+  },
+  {
+    "word": "cure",
+    "start": 439.66,
+    "end": 439.98
+  },
+  {
+    "word": "you",
+    "start": 439.98,
+    "end": 440.16
+  },
+  {
+    "word": "would",
+    "start": 440.16,
+    "end": 440.28
+  },
+  {
+    "word": "actually",
+    "start": 440.28,
+    "end": 440.58
+  },
+  {
+    "word": "try!",
+    "start": 440.58,
+    "end": 441.02
+  }
+]
